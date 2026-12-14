@@ -68,7 +68,7 @@ in
 
 // --- Query 6: dim_match ---
 let
-    Source = Csv.Document(File.Contents(DataFolderPath & "dim_match.csv"), [Delimiter=",", Columns=21, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+    Source = Csv.Document(File.Contents(DataFolderPath & "dim_match.csv"), [Delimiter=",", Columns=20, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
     PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
     ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {
         {"match_id", Int64.Type}, {"season_id", Int64.Type}, {"match_date", type date},
@@ -84,7 +84,7 @@ in
 
 // --- Query 7: fact_player_batting_innings ---
 let
-    Source = Csv.Document(File.Contents(DataFolderPath & "fact_player_batting_innings.csv"), [Delimiter=",", Columns=23, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+    Source = Csv.Document(File.Contents(DataFolderPath & "fact_player_batting_innings.csv"), [Delimiter=",", Columns=22, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
     PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
     ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {
         {"batting_innings_id", Int64.Type}, {"match_id", Int64.Type}, {"season_id", Int64.Type},
@@ -118,7 +118,7 @@ in
 
 // --- Query 9: fact_deliveries ---
 let
-    Source = Csv.Document(File.Contents(DataFolderPath & "fact_deliveries.csv"), [Delimiter=",", Columns=32, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+    Source = Csv.Document(File.Contents(DataFolderPath & "fact_deliveries.csv"), [Delimiter=",", Columns=31, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
     PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
     ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {
         {"delivery_id", Int64.Type}, {"match_id", Int64.Type}, {"season_id", Int64.Type},

@@ -433,13 +433,23 @@ def run_pipeline() -> dict[str, Any]:
     bat_match_cnt = norm_deliv.groupby("batter")["match_id"].nunique().to_dict()
     bowl_match_cnt = norm_deliv.groupby("bowler")["match_id"].nunique().to_dict()
 
-    # Player season span & teams from batting + bowling appearances
-    p_bat_meta = norm_deliv.groupby("batter").agg(
+    # Player season span & teams from batting, non-striker, bowling, and fielding appearances
+    p_bat_meta = deliv.groupby("batter").agg(
         first_s=("season_id", "min"),
         last_s=("season_id", "max"),
         teams=("batting_team_canonical", lambda s: set(s)),
     )
-    p_bowl_meta = norm_deliv.groupby("bowler").agg(
+    p_ns_meta = deliv.groupby("non_striker").agg(
+        first_s=("season_id", "min"),
+        last_s=("season_id", "max"),
+        teams=("batting_team_canonical", lambda s: set(s)),
+    )
+    p_bowl_meta = deliv.groupby("bowler").agg(
+        first_s=("season_id", "min"),
+        last_s=("season_id", "max"),
+        teams=("bowling_team_canonical", lambda s: set(s)),
+    )
+    p_field_meta = deliv.dropna(subset=["fielder"]).groupby("fielder").agg(
         first_s=("season_id", "min"),
         last_s=("season_id", "max"),
         teams=("bowling_team_canonical", lambda s: set(s)),
@@ -460,25 +470,25 @@ def run_pipeline() -> dict[str, Any]:
 
         seasons_list = []
         teams_set: set[str] = set()
-        if pname in p_bat_meta.index:
-            seasons_list.extend([int(p_bat_meta.loc[pname, "first_s"]), int(p_bat_meta.loc[pname, "last_s"])])
-            teams_set |= p_bat_meta.loc[pname, "teams"]
-        if pname in p_bowl_meta.index:
-            seasons_list.extend([int(p_bowl_meta.loc[pname, "first_s"]), int(p_bowl_meta.loc[pname, "last_s"])])
-            teams_set |= p_bowl_meta.loc[pname, "teams"]
+        for meta in (p_bat_meta, p_ns_meta, p_bowl_meta, p_field_meta):
+            if pname in meta.index:
+                seasons_list.extend([int(meta.loc[pname, "first_s"]), int(meta.loc[pname, "last_s"])])
+                teams_set |= meta.loc[pname, "teams"]
 
         player_rows.append(
             {
                 "player_id": idx,
                 "player_name": pname,
                 "primary_role": role,
-                "first_season": min(seasons_list) if seasons_list else None,
-                "last_season": max(seasons_list) if seasons_list else None,
-                "teams_played": " | ".join(sorted(teams_set)),
+                "first_season": min(seasons_list) if seasons_list else pd.NA,
+                "last_season": max(seasons_list) if seasons_list else pd.NA,
+                "teams_played": " | ".join(sorted(teams_set)) if teams_set else "Unknown",
             }
         )
 
     dim_player = pd.DataFrame(player_rows)
+    dim_player["first_season"] = dim_player["first_season"].astype("Int64")
+    dim_player["last_season"] = dim_player["last_season"].astype("Int64")
     player_id_map = dict(zip(dim_player["player_name"], dim_player["player_id"]))
     dq["total_players"] = int(len(dim_player))
 

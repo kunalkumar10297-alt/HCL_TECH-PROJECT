@@ -1,742 +1,742 @@
 player_id,player_name,primary_role,first_season,last_season,teams_played
-1,A Ashish Reddy,All-Rounder,2012.0,2016.0,Deccan Chargers | Sunrisers Hyderabad
-2,A Badoni,Batter,2022.0,2024.0,Lucknow Super Giants
-3,A Chandila,Bowler,2012.0,2013.0,Rajasthan Royals
-4,A Chopra,Batter,2008.0,2009.0,Kolkata Knight Riders
-5,A Choudhary,Bowler,2017.0,2017.0,Royal Challengers Bengaluru
-6,A Dananjaya,Batter,2018.0,2018.0,Mumbai Indians
-7,A Flintoff,Batter,2009.0,2009.0,Chennai Super Kings
-8,A Kamboj,Bowler,2024.0,2024.0,Mumbai Indians
-9,A Kumble,All-Rounder,2008.0,2010.0,Royal Challengers Bengaluru
-10,A Manohar,Batter,2022.0,2024.0,Gujarat Titans
-11,A Mishra,All-Rounder,2008.0,2024.0,Deccan Chargers | Delhi Capitals | Lucknow Super Giants | Sunrisers Hyderabad
-12,A Mithun,Bowler,2009.0,2013.0,Royal Challengers Bengaluru
-13,A Mukund,Batter,2008.0,2013.0,Chennai Super Kings | Royal Challengers Bengaluru
-14,A Nehra,All-Rounder,2008.0,2017.0,Chennai Super Kings | Delhi Capitals | Mumbai Indians | Pune Warriors | Sunrisers Hyderabad
-15,A Nel,Fielder/Sub,2008.0,2008.0,Mumbai Indians
-16,A Nortje,All-Rounder,2020.0,2024.0,Delhi Capitals
-17,A Raghuvanshi,Batter,2024.0,2024.0,Kolkata Knight Riders
-18,A Singh,Bowler,2009.0,2012.0,Rajasthan Royals
-19,A Symonds,All-Rounder,2008.0,2011.0,Deccan Chargers | Mumbai Indians
-20,A Tomar,Batter,2022.0,2022.0,Kolkata Knight Riders
-21,A Uniyal,Batter,2010.0,2010.0,Rajasthan Royals
-22,A Zampa,Bowler,2016.0,2023.0,Rajasthan Royals | Rising Pune Supergiant | Royal Challengers Bengaluru
-23,AA Bilakhia,Batter,2009.0,2010.0,Deccan Chargers
-24,AA Chavan,Bowler,2011.0,2013.0,Rajasthan Royals
-25,AA Jhunjhunwala,All-Rounder,2010.0,2012.0,Deccan Chargers | Pune Warriors | Rajasthan Royals
-26,AA Kazi,Fielder/Sub,2011.0,2011.0,Royal Challengers Bengaluru
-27,AA Kulkarni,Batter,2024.0,2024.0,Lucknow Super Giants
-28,AA Noffke,Batter,2008.0,2008.0,Royal Challengers Bengaluru
-29,AB Agarkar,All-Rounder,2008.0,2013.0,Delhi Capitals | Kolkata Knight Riders
-30,AB Barath,Batter,2010.0,2010.0,Punjab Kings
-31,AB Dinda,All-Rounder,2008.0,2017.0,Delhi Capitals | Kolkata Knight Riders | Pune Warriors | Rising Pune Supergiant | Royal Challengers Bengaluru
-32,AB McDonald,Bowler,2009.0,2013.0,Delhi Capitals | Royal Challengers Bengaluru
-33,AB de Villiers,Batter,2008.0,2021.0,Delhi Capitals | Royal Challengers Bengaluru
-34,AC Blizzard,Batter,2011.0,2012.0,Mumbai Indians
-35,AC Gilchrist,Batter,2008.0,2013.0,Deccan Chargers | Punjab Kings
-36,AC Thomas,Bowler,2011.0,2012.0,Pune Warriors
-37,AC Voges,Batter,2010.0,2010.0,Rajasthan Royals
-38,AD Hales,Batter,2018.0,2018.0,Sunrisers Hyderabad
-39,AD Mascarenhas,All-Rounder,2008.0,2013.0,Punjab Kings | Rajasthan Royals
-40,AD Mathews,All-Rounder,2009.0,2017.0,Delhi Capitals | Kolkata Knight Riders | Pune Warriors
-41,AD Nath,Batter,2016.0,2019.0,Gujarat Lions | Punjab Kings | Royal Challengers Bengaluru
-42,AD Russell,All-Rounder,2012.0,2024.0,Delhi Capitals | Kolkata Knight Riders
-43,AF Milne,Bowler,2016.0,2022.0,Chennai Super Kings | Mumbai Indians | Royal Challengers Bengaluru
-44,AG Murtaza,Bowler,2010.0,2013.0,Mumbai Indians | Pune Warriors
-45,AG Paunikar,Batter,2010.0,2011.0,Rajasthan Royals
-46,AJ Finch,Batter,2010.0,2022.0,Delhi Capitals | Gujarat Lions | Kolkata Knight Riders | Mumbai Indians | Pune Warriors | Punjab Kings | Rajasthan Royals | Royal Challengers Bengaluru | Sunrisers Hyderabad
-47,AJ Hosein,Batter,2023.0,2023.0,Sunrisers Hyderabad
-48,AJ Turner,Batter,2019.0,2024.0,Lucknow Super Giants | Rajasthan Royals
-49,AJ Tye,All-Rounder,2017.0,2022.0,Gujarat Lions | Lucknow Super Giants | Punjab Kings | Rajasthan Royals
-50,AK Markram,All-Rounder,2021.0,2024.0,Punjab Kings | Sunrisers Hyderabad
-51,AL Menaria,All-Rounder,2011.0,2013.0,Rajasthan Royals
-52,AM Nayar,All-Rounder,2008.0,2014.0,Mumbai Indians | Pune Warriors | Punjab Kings | Rajasthan Royals
-53,AM Rahane,Batter,2008.0,2024.0,Chennai Super Kings | Delhi Capitals | Kolkata Knight Riders | Mumbai Indians | Rajasthan Royals | Rising Pune Supergiant
-54,AM Salvi,Bowler,2009.0,2011.0,Delhi Capitals
-55,AN Ahmed,Bowler,2010.0,2015.0,Mumbai Indians | Royal Challengers Bengaluru
-56,AN Ghosh,Batter,2009.0,2009.0,Kolkata Knight Riders
-57,AP Dole,Bowler,2010.0,2010.0,Rajasthan Royals
-58,AP Majumdar,Batter,2012.0,2012.0,Pune Warriors
-59,AP Tare,Batter,2010.0,2017.0,Delhi Capitals | Mumbai Indians | Sunrisers Hyderabad
-60,AR Bawne,Batter,2017.0,2017.0,Delhi Capitals
-61,AR Patel,All-Rounder,2014.0,2024.0,Delhi Capitals | Punjab Kings
-62,AS Joseph,Bowler,2019.0,2024.0,Gujarat Titans | Mumbai Indians | Royal Challengers Bengaluru
-63,AS Rajpoot,Bowler,2013.0,2020.0,Chennai Super Kings | Kolkata Knight Riders | Punjab Kings | Rajasthan Royals
-64,AS Raut,Batter,2009.0,2011.0,Rajasthan Royals
-65,AS Roy,Bowler,2019.0,2024.0,Kolkata Knight Riders | Mumbai Indians
-66,AS Yadav,Batter,2008.0,2008.0,Deccan Chargers
-67,AT Carey,Batter,2020.0,2020.0,Delhi Capitals
-68,AT Rayudu,Batter,2010.0,2023.0,Chennai Super Kings | Mumbai Indians
-69,AU Rashid,Bowler,2021.0,2023.0,Punjab Kings | Sunrisers Hyderabad
-70,AUK Pathan,Batter,2011.0,2012.0,Royal Challengers Bengaluru
-71,AV Wankhade,Fielder/Sub,,,
-72,Abdul Basith,Batter,2023.0,2023.0,Rajasthan Royals
-73,Abdul Samad,Batter,2020.0,2024.0,Sunrisers Hyderabad
-74,Abdur Razzak,Batter,2008.0,2008.0,Royal Challengers Bengaluru
-75,Abhishek Sharma,All-Rounder,2018.0,2024.0,Delhi Capitals | Sunrisers Hyderabad
-76,Abishek Porel,Batter,2023.0,2024.0,Delhi Capitals
-77,Akash Deep,Bowler,2022.0,2024.0,Royal Challengers Bengaluru
-78,Akash Madhwal,Bowler,2023.0,2024.0,Mumbai Indians
-79,Akash Singh,Bowler,2021.0,2023.0,Chennai Super Kings | Rajasthan Royals
-80,Aman Hakim Khan,Batter,2022.0,2023.0,Delhi Capitals | Kolkata Knight Riders
-81,Anand Rajan,Bowler,2011.0,2013.0,Deccan Chargers | Sunrisers Hyderabad
-82,Anirudh Singh,Batter,2010.0,2010.0,Deccan Chargers
-83,Ankit Sharma,All-Rounder,2012.0,2018.0,Deccan Chargers | Rajasthan Royals | Rising Pune Supergiant | Sunrisers Hyderabad
-84,Ankit Soni,Bowler,2017.0,2017.0,Gujarat Lions
-85,Anmolpreet Singh,Batter,2021.0,2024.0,Mumbai Indians | Sunrisers Hyderabad
-86,Anuj Rawat,Batter,2021.0,2024.0,Rajasthan Royals | Royal Challengers Bengaluru
-87,Anureet Singh,Bowler,2009.0,2018.0,Kolkata Knight Riders | Punjab Kings | Rajasthan Royals
-88,Arjun Tendulkar,Bowler,2023.0,2024.0,Mumbai Indians
-89,Arshad Khan,Bowler,2023.0,2024.0,Lucknow Super Giants | Mumbai Indians
-90,Arshad Khan (2),Batter,2024.0,2024.0,Lucknow Super Giants
-91,Arshdeep Singh,All-Rounder,2019.0,2024.0,Punjab Kings
-92,Ashutosh Sharma,Batter,2024.0,2024.0,Punjab Kings
-93,Atharva Taide,Batter,2023.0,2024.0,Punjab Kings
-94,Avesh Khan,Bowler,2017.0,2024.0,Delhi Capitals | Lucknow Super Giants | Rajasthan Royals | Royal Challengers Bengaluru
-95,Azhar Mahmood,All-Rounder,2012.0,2015.0,Kolkata Knight Riders | Punjab Kings
-96,Azmatullah Omarzai,Bowler,2024.0,2024.0,Gujarat Titans
-97,B Akhil,All-Rounder,2008.0,2011.0,Kochi Tuskers Kerala | Royal Challengers Bengaluru
-98,B Aparajith,Fielder/Sub,,,
-99,B Chipli,Batter,2008.0,2013.0,Deccan Chargers | Delhi Capitals | Royal Challengers Bengaluru
-100,B Geeves,Fielder/Sub,2008.0,2008.0,Delhi Capitals
-101,B Indrajith,Batter,2022.0,2022.0,Kolkata Knight Riders
-102,B Kumar,All-Rounder,2011.0,2024.0,Pune Warriors | Sunrisers Hyderabad
-103,B Laughlin,Bowler,2013.0,2018.0,Chennai Super Kings | Rajasthan Royals
-104,B Lee,All-Rounder,2008.0,2013.0,Kolkata Knight Riders | Punjab Kings
-105,B Sai Sudharsan,Batter,2022.0,2024.0,Gujarat Titans
-106,B Stanlake,Bowler,2017.0,2018.0,Royal Challengers Bengaluru | Sunrisers Hyderabad
-107,B Sumanth,Batter,2010.0,2010.0,Deccan Chargers
-108,BA Bhatt,Bowler,2011.0,2013.0,Punjab Kings
-109,BA Stokes,All-Rounder,2017.0,2023.0,Chennai Super Kings | Rajasthan Royals | Rising Pune Supergiant
-110,BAW Mendis,Bowler,2008.0,2013.0,Kolkata Knight Riders | Pune Warriors
-111,BB McCullum,Batter,2008.0,2018.0,Chennai Super Kings | Gujarat Lions | Kochi Tuskers Kerala | Kolkata Knight Riders | Royal Challengers Bengaluru
-112,BB Samantray,Batter,2012.0,2013.0,Deccan Chargers | Sunrisers Hyderabad
-113,BB Sran,Bowler,2015.0,2019.0,Mumbai Indians | Punjab Kings | Rajasthan Royals | Sunrisers Hyderabad
-114,BCJ Cutting,All-Rounder,2014.0,2019.0,Mumbai Indians | Rajasthan Royals | Sunrisers Hyderabad
-115,BE Hendricks,Bowler,2014.0,2015.0,Punjab Kings
-116,BJ Haddin,Batter,2011.0,2011.0,Kolkata Knight Riders
-117,BJ Hodge,All-Rounder,2008.0,2014.0,Kochi Tuskers Kerala | Kolkata Knight Riders | Rajasthan Royals
-118,BJ Rohrer,Batter,2013.0,2013.0,Delhi Capitals
-119,BMAJ Mendis,Batter,2013.0,2013.0,Delhi Capitals
-120,BR Dunk,Batter,2014.0,2014.0,Mumbai Indians
-121,BR Sharath,Batter,2024.0,2024.0,Gujarat Titans
-122,BW Hilfenhaus,Bowler,2012.0,2014.0,Chennai Super Kings
-123,Basil Thampi,Bowler,2017.0,2022.0,Gujarat Lions | Mumbai Indians | Sunrisers Hyderabad
-124,Bipul Sharma,All-Rounder,2010.0,2017.0,Punjab Kings | Sunrisers Hyderabad
-125,C Ganapathy,Fielder/Sub,2010.0,2010.0,Chennai Super Kings
-126,C Green,All-Rounder,2023.0,2024.0,Mumbai Indians | Royal Challengers Bengaluru
-127,C Madan,Batter,2010.0,2010.0,Mumbai Indians
-128,C Munro,Batter,2016.0,2019.0,Delhi Capitals | Kolkata Knight Riders
-129,C Nanda,Bowler,2009.0,2009.0,Mumbai Indians
-130,C Sakariya,Bowler,2021.0,2023.0,Delhi Capitals | Rajasthan Royals
-131,C de Grandhomme,All-Rounder,2017.0,2019.0,Kolkata Knight Riders | Royal Challengers Bengaluru
-132,CA Ingram,Batter,2011.0,2019.0,Delhi Capitals
-133,CA Lynn,Batter,2012.0,2021.0,Deccan Chargers | Kolkata Knight Riders | Mumbai Indians
-134,CA Pujara,Batter,2010.0,2014.0,Kolkata Knight Riders | Punjab Kings | Royal Challengers Bengaluru
-135,CH Gayle,All-Rounder,2009.0,2021.0,Kolkata Knight Riders | Punjab Kings | Royal Challengers Bengaluru
-136,CH Morris,All-Rounder,2013.0,2021.0,Chennai Super Kings | Delhi Capitals | Rajasthan Royals | Royal Challengers Bengaluru
-137,CJ Anderson,All-Rounder,2014.0,2018.0,Delhi Capitals | Mumbai Indians | Royal Challengers Bengaluru
-138,CJ Dala,Fielder/Sub,2018.0,2018.0,Delhi Capitals
-139,CJ Ferguson,Batter,2011.0,2012.0,Pune Warriors
-140,CJ Green,Fielder/Sub,2020.0,2020.0,Kolkata Knight Riders
-141,CJ Jordan,All-Rounder,2016.0,2023.0,Chennai Super Kings | Mumbai Indians | Punjab Kings | Royal Challengers Bengaluru | Sunrisers Hyderabad
-142,CJ McKay,Batter,2012.0,2012.0,Mumbai Indians
-143,CK Kapugedera,Batter,2008.0,2008.0,Chennai Super Kings
-144,CK Langeveldt,Bowler,2009.0,2011.0,Kolkata Knight Riders | Royal Challengers Bengaluru
-145,CL White,Batter,2008.0,2013.0,Deccan Chargers | Royal Challengers Bengaluru | Sunrisers Hyderabad
-146,CM Gautam,Batter,2013.0,2015.0,Delhi Capitals | Mumbai Indians
-147,CR Brathwaite,All-Rounder,2016.0,2019.0,Delhi Capitals | Kolkata Knight Riders | Sunrisers Hyderabad
-148,CR Woakes,All-Rounder,2017.0,2021.0,Delhi Capitals | Kolkata Knight Riders | Royal Challengers Bengaluru
-149,CRD Fernando,Bowler,2008.0,2010.0,Mumbai Indians
-150,CV Varun,All-Rounder,2019.0,2024.0,Kolkata Knight Riders | Punjab Kings
-151,D Brevis,Batter,2022.0,2024.0,Mumbai Indians
-152,D Ferreira,Batter,2024.0,2024.0,Rajasthan Royals
-153,D Jansen,Fielder/Sub,2023.0,2023.0,Mumbai Indians
-154,D Kalyankrishna,Bowler,2008.0,2008.0,Deccan Chargers
-155,D Padikkal,Batter,2020.0,2024.0,Lucknow Super Giants | Rajasthan Royals | Royal Challengers Bengaluru
-156,D Pretorius,Bowler,2022.0,2023.0,Chennai Super Kings
-157,D Salunkhe,Bowler,2008.0,2008.0,Rajasthan Royals
-158,D Wiese,All-Rounder,2015.0,2023.0,Kolkata Knight Riders | Royal Challengers Bengaluru
-159,D du Preez,Batter,2009.0,2009.0,Royal Challengers Bengaluru
-160,DA Miller,Batter,2012.0,2024.0,Gujarat Titans | Punjab Kings | Rajasthan Royals
-161,DA Warner,Batter,2009.0,2024.0,Delhi Capitals | Sunrisers Hyderabad
-162,DAJ Bracewell,Batter,2012.0,2012.0,Delhi Capitals
-163,DB Das,Batter,2008.0,2013.0,Kolkata Knight Riders
-164,DB Ravi Teja,Batter,2008.0,2013.0,Deccan Chargers | Sunrisers Hyderabad
-165,DE Bollinger,Bowler,2010.0,2012.0,Chennai Super Kings
-166,DG Nalkande,Bowler,2022.0,2024.0,Gujarat Titans
-167,DH Yagnik,Batter,2011.0,2014.0,Rajasthan Royals
-168,DJ Bravo,All-Rounder,2008.0,2022.0,Chennai Super Kings | Gujarat Lions | Mumbai Indians
-169,DJ Harris,Batter,2012.0,2012.0,Deccan Chargers
-170,DJ Hooda,All-Rounder,2015.0,2024.0,Lucknow Super Giants | Punjab Kings | Rajasthan Royals | Sunrisers Hyderabad
-171,DJ Hussey,All-Rounder,2008.0,2014.0,Chennai Super Kings | Kolkata Knight Riders | Punjab Kings
-172,DJ Jacobs,Batter,2011.0,2012.0,Mumbai Indians
-173,DJ Malan,Batter,2021.0,2021.0,Punjab Kings
-174,DJ Mitchell,Batter,2022.0,2024.0,Chennai Super Kings | Rajasthan Royals
-175,DJ Muthuswami,Bowler,2015.0,2015.0,Delhi Capitals
-176,DJ Thornely,Batter,2008.0,2008.0,Mumbai Indians
-177,DJ Willey,Bowler,2018.0,2023.0,Chennai Super Kings | Royal Challengers Bengaluru
-178,DJG Sammy,All-Rounder,2013.0,2015.0,Royal Challengers Bengaluru | Sunrisers Hyderabad
-179,DJM Short,Batter,2018.0,2018.0,Rajasthan Royals
-180,DL Chahar,All-Rounder,2016.0,2024.0,Chennai Super Kings | Rising Pune Supergiant
-181,DL Vettori,All-Rounder,2008.0,2012.0,Delhi Capitals | Royal Challengers Bengaluru
-182,DM Bravo,Batter,2017.0,2017.0,Kolkata Knight Riders
-183,DNT Zoysa,Bowler,2008.0,2008.0,Deccan Chargers
-184,DP Conway,Batter,2022.0,2023.0,Chennai Super Kings
-185,DP Nannes,Bowler,2009.0,2013.0,Chennai Super Kings | Delhi Capitals | Royal Challengers Bengaluru
-186,DP Vijaykumar,Bowler,2008.0,2008.0,Deccan Chargers
-187,DPMD Jayawardene,Batter,2008.0,2013.0,Delhi Capitals | Kochi Tuskers Kerala | Punjab Kings
-188,DR Martyn,Batter,2010.0,2010.0,Rajasthan Royals
-189,DR Sams,All-Rounder,2020.0,2022.0,Delhi Capitals | Mumbai Indians | Royal Challengers Bengaluru
-190,DR Shorey,Batter,2018.0,2019.0,Chennai Super Kings
-191,DR Smith,All-Rounder,2008.0,2017.0,Chennai Super Kings | Deccan Chargers | Gujarat Lions | Mumbai Indians
-192,DS Kulkarni,All-Rounder,2008.0,2021.0,Gujarat Lions | Mumbai Indians | Rajasthan Royals
-193,DS Lehmann,Batter,2008.0,2008.0,Rajasthan Royals
-194,DT Christian,All-Rounder,2011.0,2021.0,Deccan Chargers | Delhi Capitals | Rising Pune Supergiant | Royal Challengers Bengaluru
-195,DT Patil,Batter,2008.0,2008.0,Royal Challengers Bengaluru
-196,DW Steyn,All-Rounder,2008.0,2020.0,Deccan Chargers | Gujarat Lions | Royal Challengers Bengaluru | Sunrisers Hyderabad
-197,Dhruv Jurel,Batter,2023.0,2024.0,Rajasthan Royals
-198,E Lewis,Batter,2018.0,2022.0,Lucknow Super Giants | Mumbai Indians | Rajasthan Royals
-199,EJG Morgan,Batter,2010.0,2021.0,Kolkata Knight Riders | Punjab Kings | Royal Challengers Bengaluru | Sunrisers Hyderabad
-200,ER Dwivedi,Batter,2016.0,2016.0,Gujarat Lions
-201,F Behardien,Batter,2016.0,2016.0,Punjab Kings
-202,F du Plessis,Batter,2012.0,2024.0,Chennai Super Kings | Rising Pune Supergiant | Royal Challengers Bengaluru
-203,FA Allen,Bowler,2021.0,2022.0,Mumbai Indians | Punjab Kings
-204,FH Edwards,Bowler,2009.0,2009.0,Deccan Chargers
-205,FY Fazal,Batter,2010.0,2011.0,Rajasthan Royals
-206,Fazalhaq Farooqi,Bowler,2022.0,2023.0,Sunrisers Hyderabad
-207,G Coetzee,Bowler,2024.0,2024.0,Mumbai Indians
-208,G Gambhir,Batter,2008.0,2018.0,Delhi Capitals | Kolkata Knight Riders
-209,GB Hogg,Bowler,2012.0,2016.0,Kolkata Knight Riders | Rajasthan Royals
-210,GC Smith,Batter,2008.0,2011.0,Pune Warriors | Rajasthan Royals
-211,GC Viljoen,Bowler,2019.0,2019.0,Punjab Kings
-212,GD McGrath,Bowler,2008.0,2008.0,Delhi Capitals
-213,GD Phillips,Batter,2021.0,2023.0,Rajasthan Royals | Sunrisers Hyderabad
-214,GH Vihari,Batter,2013.0,2019.0,Delhi Capitals | Sunrisers Hyderabad
-215,GHS Garton,Bowler,2021.0,2021.0,Royal Challengers Bengaluru
-216,GJ Bailey,Batter,2009.0,2016.0,Chennai Super Kings | Punjab Kings | Rising Pune Supergiant
-217,GJ Maxwell,All-Rounder,2012.0,2024.0,Delhi Capitals | Mumbai Indians | Punjab Kings | Royal Challengers Bengaluru
-218,GR Napier,Batter,2009.0,2009.0,Mumbai Indians
-219,GS Sandhu,Fielder/Sub,2015.0,2015.0,Delhi Capitals
-220,Gagandeep Singh,Bowler,2008.0,2008.0,Punjab Kings
-221,Gulbadin Naib,Batter,2024.0,2024.0,Delhi Capitals
-222,Gurkeerat Singh,Batter,2012.0,2020.0,Punjab Kings | Royal Challengers Bengaluru
-223,Gurnoor Brar,Fielder/Sub,2023.0,2023.0,Punjab Kings
-224,H Das,Batter,2008.0,2008.0,Deccan Chargers
-225,H Klaasen,Batter,2018.0,2024.0,Rajasthan Royals | Royal Challengers Bengaluru | Sunrisers Hyderabad
-226,H Sharma,Fielder/Sub,2023.0,2024.0,Royal Challengers Bengaluru
-227,HC Brook,Batter,2023.0,2023.0,Sunrisers Hyderabad
-228,HE van der Dussen,Batter,2022.0,2022.0,Rajasthan Royals
-229,HF Gurney,Bowler,2019.0,2019.0,Kolkata Knight Riders
-230,HH Gibbs,Batter,2008.0,2012.0,Deccan Chargers | Mumbai Indians
-231,HH Pandya,All-Rounder,2015.0,2024.0,Gujarat Titans | Mumbai Indians
-232,HM Amla,Batter,2016.0,2017.0,Punjab Kings
-233,HR Shokeen,Bowler,2022.0,2023.0,Mumbai Indians
-234,HV Patel,All-Rounder,2012.0,2024.0,Delhi Capitals | Punjab Kings | Royal Challengers Bengaluru
-235,Harbhajan Singh,All-Rounder,2008.0,2021.0,Chennai Super Kings | Kolkata Knight Riders | Mumbai Indians
-236,Harmeet Singh,Bowler,2009.0,2013.0,Deccan Chargers | Punjab Kings | Rajasthan Royals
-237,Harpreet Brar,All-Rounder,2019.0,2024.0,Punjab Kings
-238,Harpreet Singh,Batter,2011.0,2024.0,Pune Warriors | Punjab Kings
-239,Harshit Rana,Bowler,2022.0,2024.0,Kolkata Knight Riders
-240,I Malhotra,Batter,2011.0,2011.0,Deccan Chargers
-241,I Sharma,All-Rounder,2008.0,2024.0,Deccan Chargers | Delhi Capitals | Kolkata Knight Riders | Punjab Kings | Rising Pune Supergiant | Sunrisers Hyderabad
-242,I Udana,Bowler,2020.0,2020.0,Royal Challengers Bengaluru
-243,IC Pandey,Bowler,2013.0,2015.0,Chennai Super Kings | Pune Warriors
-244,IC Porel,Fielder/Sub,2021.0,2021.0,Punjab Kings
-245,IK Pathan,All-Rounder,2008.0,2017.0,Delhi Capitals | Gujarat Lions | Punjab Kings | Rising Pune Supergiant | Sunrisers Hyderabad
-246,IR Jaggi,Batter,2011.0,2017.0,Deccan Chargers | Kolkata Knight Riders
-247,IS Sodhi,Bowler,2018.0,2019.0,Rajasthan Royals
-248,Imran Tahir,Bowler,2014.0,2021.0,Chennai Super Kings | Delhi Capitals | Rising Pune Supergiant
-249,Iqbal Abdulla,All-Rounder,2008.0,2017.0,Kolkata Knight Riders | Rajasthan Royals | Royal Challengers Bengaluru
-250,Ishan Kishan,Batter,2016.0,2024.0,Gujarat Lions | Mumbai Indians
-251,J Arunkumar,Batter,2008.0,2008.0,Royal Challengers Bengaluru
-252,J Botha,All-Rounder,2009.0,2015.0,Delhi Capitals | Kolkata Knight Riders | Rajasthan Royals
-253,J Fraser-McGurk,Batter,2024.0,2024.0,Delhi Capitals
-254,J Little,Bowler,2023.0,2024.0,Gujarat Titans
-255,J Suchith,Bowler,2015.0,2022.0,Delhi Capitals | Mumbai Indians | Sunrisers Hyderabad
-256,J Syed Mohammad,Bowler,2011.0,2013.0,Royal Challengers Bengaluru
-257,J Theron,Bowler,2010.0,2015.0,Deccan Chargers | Punjab Kings | Rajasthan Royals
-258,J Yadav,Bowler,2015.0,2023.0,Delhi Capitals | Gujarat Titans | Mumbai Indians
-259,JA Morkel,All-Rounder,2008.0,2016.0,Chennai Super Kings | Delhi Capitals | Rising Pune Supergiant | Royal Challengers Bengaluru
-260,JA Richardson,Bowler,2021.0,2024.0,Delhi Capitals | Punjab Kings
-261,JC Archer,All-Rounder,2018.0,2023.0,Mumbai Indians | Rajasthan Royals
-262,JC Buttler,Batter,2016.0,2024.0,Mumbai Indians | Rajasthan Royals
-263,JD Ryder,All-Rounder,2009.0,2012.0,Pune Warriors | Royal Challengers Bengaluru
-264,JD Unadkat,All-Rounder,2010.0,2024.0,Delhi Capitals | Kolkata Knight Riders | Lucknow Super Giants | Mumbai Indians | Rajasthan Royals | Rising Pune Supergiant | Royal Challengers Bengaluru | Sunrisers Hyderabad
-265,JDP Oram,All-Rounder,2008.0,2013.0,Chennai Super Kings | Mumbai Indians | Rajasthan Royals
-266,JDS Neesham,All-Rounder,2014.0,2022.0,Delhi Capitals | Mumbai Indians | Punjab Kings | Rajasthan Royals
-267,JE Root,Batter,2023.0,2023.0,Rajasthan Royals
-268,JE Taylor,Bowler,2011.0,2011.0,Pune Warriors
-269,JEC Franklin,All-Rounder,2011.0,2012.0,Mumbai Indians
-270,JH Kallis,All-Rounder,2008.0,2014.0,Kolkata Knight Riders | Royal Challengers Bengaluru
-271,JJ Bumrah,All-Rounder,2013.0,2024.0,Mumbai Indians
-272,JJ Roy,Batter,2017.0,2023.0,Delhi Capitals | Gujarat Lions | Kolkata Knight Riders | Sunrisers Hyderabad
-273,JJ van der Wath,Batter,2011.0,2011.0,Royal Challengers Bengaluru
-274,JL Denly,Batter,2019.0,2019.0,Kolkata Knight Riders
-275,JL Pattinson,Bowler,2020.0,2020.0,Mumbai Indians
-276,JM Bairstow,Batter,2019.0,2024.0,Punjab Kings | Sunrisers Hyderabad
-277,JM Kemp,Bowler,2010.0,2010.0,Chennai Super Kings
-278,JM Sharma,Batter,2022.0,2024.0,Punjab Kings
-279,JO Holder,All-Rounder,2013.0,2023.0,Chennai Super Kings | Kolkata Knight Riders | Lucknow Super Giants | Rajasthan Royals | Sunrisers Hyderabad
-280,JP Behrendorff,Bowler,2019.0,2023.0,Mumbai Indians
-281,JP Duminy,All-Rounder,2009.0,2018.0,Deccan Chargers | Delhi Capitals | Mumbai Indians
-282,JP Faulkner,All-Rounder,2011.0,2017.0,Gujarat Lions | Pune Warriors | Punjab Kings | Rajasthan Royals
-283,JPR Scantlebury-Searles,Bowler,2018.0,2018.0,Kolkata Knight Riders
-284,JR Hazlewood,Bowler,2020.0,2023.0,Chennai Super Kings | Royal Challengers Bengaluru
-285,JR Hopes,All-Rounder,2008.0,2011.0,Delhi Capitals | Punjab Kings
-286,JR Philippe,Batter,2020.0,2020.0,Royal Challengers Bengaluru
-287,JW Hastings,Bowler,2014.0,2016.0,Chennai Super Kings | Kolkata Knight Riders
-288,Jalaj S Saxena,Fielder/Sub,2021.0,2021.0,Punjab Kings
-289,Jaskaran Singh,Bowler,2009.0,2010.0,Deccan Chargers
-290,Joginder Sharma,Bowler,2008.0,2011.0,Chennai Super Kings
-291,K Goel,Batter,2008.0,2010.0,Punjab Kings
-292,K Gowtham,All-Rounder,2018.0,2024.0,Lucknow Super Giants | Punjab Kings | Rajasthan Royals
-293,K Kartikeya,Bowler,2022.0,2023.0,Mumbai Indians
-294,K Khejroliya,Bowler,2018.0,2023.0,Kolkata Knight Riders | Royal Challengers Bengaluru
-295,K Rabada,All-Rounder,2017.0,2024.0,Delhi Capitals | Punjab Kings
-296,K Santokie,Fielder/Sub,2014.0,2014.0,Mumbai Indians
-297,K Upadhyay,Bowler,2012.0,2013.0,Pune Warriors
-298,K Yadav,Bowler,2021.0,2023.0,Rajasthan Royals
-299,KA Jamieson,Bowler,2021.0,2021.0,Royal Challengers Bengaluru
-300,KA Maharaj,Batter,2024.0,2024.0,Rajasthan Royals
-301,KA Pollard,All-Rounder,2010.0,2022.0,Mumbai Indians
-302,KAJ Roach,Batter,2010.0,2010.0,Deccan Chargers
-303,KB Arun Karthik,Batter,2010.0,2013.0,Chennai Super Kings | Royal Challengers Bengaluru
-304,KC Cariappa,Bowler,2015.0,2019.0,Kolkata Knight Riders | Punjab Kings
-305,KC Sangakkara,Batter,2008.0,2013.0,Deccan Chargers | Punjab Kings | Sunrisers Hyderabad
-306,KD Karthik,Batter,2008.0,2024.0,Delhi Capitals | Gujarat Lions | Kolkata Knight Riders | Mumbai Indians | Punjab Kings | Royal Challengers Bengaluru
-307,KH Devdhar,Fielder/Sub,,,
-308,KH Pandya,All-Rounder,2016.0,2024.0,Lucknow Super Giants | Mumbai Indians
-309,KJ Abbott,Bowler,2016.0,2016.0,Punjab Kings
-310,KK Ahmed,Bowler,2018.0,2024.0,Delhi Capitals | Sunrisers Hyderabad
-311,KK Cooper,All-Rounder,2012.0,2014.0,Rajasthan Royals
-312,KK Nair,Batter,2013.0,2022.0,Delhi Capitals | Punjab Kings | Rajasthan Royals | Royal Challengers Bengaluru
-313,KL Nagarkoti,Bowler,2020.0,2022.0,Delhi Capitals | Kolkata Knight Riders
-314,KL Rahul,Batter,2013.0,2024.0,Lucknow Super Giants | Punjab Kings | Royal Challengers Bengaluru | Sunrisers Hyderabad
-315,KM Asif,Bowler,2018.0,2023.0,Chennai Super Kings | Rajasthan Royals
-316,KM Jadhav,Batter,2010.0,2023.0,Chennai Super Kings | Delhi Capitals | Kochi Tuskers Kerala | Royal Challengers Bengaluru | Sunrisers Hyderabad
-317,KMA Paul,Bowler,2019.0,2019.0,Delhi Capitals
-318,KMDN Kulasekara,Bowler,2011.0,2012.0,Chennai Super Kings
-319,KP Appanna,Bowler,2009.0,2012.0,Royal Challengers Bengaluru
-320,KP Pietersen,All-Rounder,2009.0,2016.0,Delhi Capitals | Rising Pune Supergiant | Royal Challengers Bengaluru
-321,KR Mayers,Batter,2023.0,2023.0,Lucknow Super Giants
-322,KR Sen,Bowler,2022.0,2024.0,Rajasthan Royals
-323,KS Bharat,Batter,2021.0,2022.0,Delhi Capitals | Royal Challengers Bengaluru
-324,KS Sharma,Batter,2022.0,2023.0,Lucknow Super Giants
-325,KS Williamson,Batter,2015.0,2024.0,Gujarat Titans | Sunrisers Hyderabad
-326,KT Maphaka,Fielder/Sub,2024.0,2024.0,Mumbai Indians
-327,KV Sharma,All-Rounder,2009.0,2024.0,Chennai Super Kings | Mumbai Indians | Royal Challengers Bengaluru | Sunrisers Hyderabad
-328,KW Richardson,Bowler,2013.0,2021.0,Pune Warriors | Rajasthan Royals | Royal Challengers Bengaluru
-329,Kamran Akmal,Batter,2008.0,2008.0,Rajasthan Royals
-330,Kamran Khan,Bowler,2009.0,2011.0,Pune Warriors | Rajasthan Royals
-331,Karanveer Singh,Bowler,2014.0,2015.0,Punjab Kings
-332,Kartik Tyagi,Bowler,2020.0,2024.0,Gujarat Titans | Rajasthan Royals | Sunrisers Hyderabad
-333,Kuldeep Yadav,All-Rounder,2016.0,2024.0,Delhi Capitals | Kolkata Knight Riders
-334,Kumar Kushagra,Batter,2024.0,2024.0,Delhi Capitals
-335,L Ablish,Bowler,2010.0,2011.0,Punjab Kings
-336,L Balaji,All-Rounder,2008.0,2014.0,Chennai Super Kings | Kolkata Knight Riders | Punjab Kings
-337,L Ngidi,Bowler,2018.0,2021.0,Chennai Super Kings
-338,L Ronchi,Batter,2008.0,2009.0,Mumbai Indians
-339,L Wood,Batter,2024.0,2024.0,Mumbai Indians
-340,LA Carseldine,Batter,2009.0,2009.0,Rajasthan Royals
-341,LA Pomersbach,Batter,2008.0,2013.0,Punjab Kings | Royal Challengers Bengaluru
-342,LB Williams,Batter,2024.0,2024.0,Delhi Capitals
-343,LE Plunkett,Bowler,2018.0,2018.0,Delhi Capitals
-344,LH Ferguson,Bowler,2017.0,2024.0,Gujarat Titans | Kolkata Knight Riders | Rising Pune Supergiant | Royal Challengers Bengaluru
-345,LI Meriwala,Fielder/Sub,2021.0,2021.0,Delhi Capitals
-346,LJ Wright,Bowler,2012.0,2013.0,Pune Warriors
-347,LMP Simmons,Batter,2014.0,2017.0,Mumbai Indians
-348,LPC Silva,Batter,2008.0,2008.0,Deccan Chargers
-349,LR Shukla,All-Rounder,2008.0,2014.0,Delhi Capitals | Kolkata Knight Riders
-350,LRPL Taylor,Batter,2008.0,2014.0,Delhi Capitals | Pune Warriors | Rajasthan Royals | Royal Challengers Bengaluru
-351,LS Livingstone,All-Rounder,2019.0,2024.0,Punjab Kings | Rajasthan Royals
-352,Lalit Yadav,All-Rounder,2021.0,2024.0,Delhi Capitals
-353,Liton Das,Batter,2023.0,2023.0,Kolkata Knight Riders
-354,M Ashwin,All-Rounder,2016.0,2023.0,Mumbai Indians | Punjab Kings | Rajasthan Royals | Rising Pune Supergiant | Royal Challengers Bengaluru
-355,M Jansen,All-Rounder,2021.0,2024.0,Mumbai Indians | Sunrisers Hyderabad
-356,M Kaif,Batter,2008.0,2012.0,Punjab Kings | Rajasthan Royals | Royal Challengers Bengaluru
-357,M Kartik,All-Rounder,2008.0,2014.0,Kolkata Knight Riders | Pune Warriors | Punjab Kings | Royal Challengers Bengaluru
-358,M Klinger,Batter,2011.0,2011.0,Kochi Tuskers Kerala
-359,M Manhas,Batter,2009.0,2014.0,Chennai Super Kings | Delhi Capitals | Pune Warriors
-360,M Markande,All-Rounder,2018.0,2024.0,Mumbai Indians | Rajasthan Royals | Sunrisers Hyderabad
-361,M Morkel,All-Rounder,2009.0,2016.0,Delhi Capitals | Kolkata Knight Riders | Rajasthan Royals
-362,M Muralitharan,Bowler,2008.0,2014.0,Chennai Super Kings | Kochi Tuskers Kerala | Royal Challengers Bengaluru
-363,M Ntini,Bowler,2008.0,2008.0,Chennai Super Kings
-364,M Pathirana,Bowler,2022.0,2024.0,Chennai Super Kings
-365,M Prasidh Krishna,Bowler,2018.0,2022.0,Kolkata Knight Riders | Rajasthan Royals
-366,M Rawat,Batter,2008.0,2013.0,Pune Warriors | Rajasthan Royals
-367,M Shahrukh Khan,Batter,2021.0,2024.0,Gujarat Titans | Punjab Kings
-368,M Siddharth,Bowler,2024.0,2024.0,Lucknow Super Giants
-369,M Theekshana,Bowler,2022.0,2024.0,Chennai Super Kings
-370,M Vijay,Batter,2009.0,2020.0,Chennai Super Kings | Delhi Capitals | Punjab Kings
-371,M Vohra,Batter,2013.0,2023.0,Lucknow Super Giants | Punjab Kings | Rajasthan Royals | Royal Challengers Bengaluru
-372,M de Lange,Bowler,2012.0,2015.0,Kolkata Knight Riders | Mumbai Indians
-373,MA Agarwal,Batter,2011.0,2024.0,Delhi Capitals | Punjab Kings | Rising Pune Supergiant | Royal Challengers Bengaluru | Sunrisers Hyderabad
-374,MA Khote,Batter,2008.0,2008.0,Mumbai Indians
-375,MA Starc,All-Rounder,2014.0,2024.0,Kolkata Knight Riders | Royal Challengers Bengaluru
-376,MA Wood,Bowler,2018.0,2023.0,Chennai Super Kings | Lucknow Super Giants
-377,MB Parmar,Fielder/Sub,2010.0,2010.0,Kolkata Knight Riders
-378,MC Henriques,All-Rounder,2009.0,2021.0,Delhi Capitals | Kolkata Knight Riders | Punjab Kings | Royal Challengers Bengaluru | Sunrisers Hyderabad
-379,MC Juneja,Batter,2013.0,2013.0,Delhi Capitals
-380,MD Mishra,Batter,2010.0,2012.0,Deccan Chargers | Pune Warriors
-381,MD Shanaka,Batter,2023.0,2023.0,Gujarat Titans
-382,MDKJ Perera,Batter,2013.0,2013.0,Rajasthan Royals
-383,MEK Hussey,Batter,2008.0,2015.0,Chennai Super Kings | Mumbai Indians
-384,MF Maharoof,All-Rounder,2008.0,2010.0,Delhi Capitals
-385,MG Bracewell,Bowler,2023.0,2023.0,Royal Challengers Bengaluru
-386,MG Johnson,All-Rounder,2013.0,2018.0,Kolkata Knight Riders | Mumbai Indians | Punjab Kings
-387,MG Neser,Fielder/Sub,2013.0,2013.0,Punjab Kings
-388,MJ Clarke,Batter,2012.0,2012.0,Pune Warriors
-389,MJ Guptill,Batter,2016.0,2019.0,Mumbai Indians | Punjab Kings | Sunrisers Hyderabad
-390,MJ Henry,Bowler,2017.0,2024.0,Lucknow Super Giants | Punjab Kings
-391,MJ Lumb,Batter,2010.0,2011.0,Deccan Chargers | Rajasthan Royals
-392,MJ McClenaghan,All-Rounder,2015.0,2019.0,Mumbai Indians
-393,MJ Santner,All-Rounder,2019.0,2024.0,Chennai Super Kings
-394,MJ Suthar,Batter,2024.0,2024.0,Gujarat Titans
-395,MK Lomror,All-Rounder,2018.0,2024.0,Rajasthan Royals | Royal Challengers Bengaluru
-396,MK Pandey,Batter,2008.0,2024.0,Delhi Capitals | Kolkata Knight Riders | Lucknow Super Giants | Mumbai Indians | Pune Warriors | Royal Challengers Bengaluru | Sunrisers Hyderabad
-397,MK Tiwary,Batter,2008.0,2018.0,Delhi Capitals | Kolkata Knight Riders | Punjab Kings | Rising Pune Supergiant
-398,ML Hayden,Batter,2008.0,2010.0,Chennai Super Kings
-399,MM Ali,All-Rounder,2018.0,2024.0,Chennai Super Kings | Royal Challengers Bengaluru
-400,MM Patel,All-Rounder,2008.0,2017.0,Gujarat Lions | Mumbai Indians | Rajasthan Royals
-401,MM Sharma,All-Rounder,2013.0,2024.0,Chennai Super Kings | Delhi Capitals | Gujarat Titans | Punjab Kings
-402,MN Samuels,All-Rounder,2012.0,2017.0,Delhi Capitals | Pune Warriors
-403,MN van Wyk,Batter,2009.0,2009.0,Kolkata Knight Riders
-404,MP Stoinis,All-Rounder,2016.0,2024.0,Delhi Capitals | Lucknow Super Giants | Punjab Kings | Royal Challengers Bengaluru
-405,MP Yadav,Bowler,2024.0,2024.0,Lucknow Super Giants
-406,MR Marsh,All-Rounder,2010.0,2024.0,Deccan Chargers | Delhi Capitals | Pune Warriors | Rising Pune Supergiant | Sunrisers Hyderabad
-407,MS Bisla,Batter,2010.0,2015.0,Kolkata Knight Riders | Punjab Kings | Royal Challengers Bengaluru
-408,MS Dhoni,Batter,2008.0,2024.0,Chennai Super Kings | Rising Pune Supergiant
-409,MS Gony,All-Rounder,2008.0,2017.0,Chennai Super Kings | Deccan Chargers | Gujarat Lions | Punjab Kings
-410,MS Wade,Batter,2011.0,2024.0,Delhi Capitals | Gujarat Titans
-411,MV Boucher,Batter,2008.0,2011.0,Kolkata Knight Riders | Royal Challengers Bengaluru
-412,MW Short,Batter,2023.0,2023.0,Punjab Kings
-413,Mandeep Singh,Batter,2010.0,2023.0,Delhi Capitals | Kolkata Knight Riders | Punjab Kings | Royal Challengers Bengaluru
-414,Mashrafe Mortaza,Batter,2009.0,2009.0,Kolkata Knight Riders
-415,Mayank Dagar,Bowler,2023.0,2024.0,Royal Challengers Bengaluru | Sunrisers Hyderabad
-416,Milind Kumar,Fielder/Sub,,,
-417,Misbah-ul-Haq,Batter,2008.0,2008.0,Royal Challengers Bengaluru
-418,Mohammad Ashraful,Batter,2009.0,2009.0,Mumbai Indians
-419,Mohammad Asif,Bowler,2008.0,2008.0,Delhi Capitals
-420,Mohammad Hafeez,Batter,2008.0,2008.0,Kolkata Knight Riders
-421,Mohammad Nabi,All-Rounder,2017.0,2024.0,Mumbai Indians | Sunrisers Hyderabad
-422,Mohammed Shami,All-Rounder,2013.0,2023.0,Delhi Capitals | Gujarat Titans | Kolkata Knight Riders | Punjab Kings
-423,Mohammed Siraj,All-Rounder,2017.0,2024.0,Royal Challengers Bengaluru | Sunrisers Hyderabad
-424,Mohit Rathee,Batter,2023.0,2023.0,Punjab Kings
-425,Mohsin Khan,Bowler,2022.0,2024.0,Lucknow Super Giants
-426,Monu Kumar,Fielder/Sub,2020.0,2020.0,Chennai Super Kings
-427,Mujeeb Ur Rahman,Bowler,2018.0,2021.0,Punjab Kings | Sunrisers Hyderabad
-428,Mukesh Choudhary,Bowler,2022.0,2024.0,Chennai Super Kings
-429,Mukesh Kumar,Bowler,2023.0,2024.0,Delhi Capitals
-430,Mustafizur Rahman,Bowler,2016.0,2024.0,Chennai Super Kings | Delhi Capitals | Mumbai Indians | Rajasthan Royals | Sunrisers Hyderabad
-431,N Burger,Bowler,2024.0,2024.0,Rajasthan Royals
-432,N Jagadeesan,Batter,2020.0,2023.0,Chennai Super Kings | Kolkata Knight Riders
-433,N Pooran,Batter,2019.0,2024.0,Lucknow Super Giants | Punjab Kings | Sunrisers Hyderabad
-434,N Rana,All-Rounder,2016.0,2024.0,Kolkata Knight Riders | Mumbai Indians
-435,N Saini,Batter,2012.0,2012.0,Punjab Kings
-436,N Thushara,Bowler,2024.0,2024.0,Mumbai Indians
-437,N Wadhera,Batter,2023.0,2024.0,Mumbai Indians
-438,NA Saini,Fielder/Sub,2023.0,2023.0,Rajasthan Royals
-439,NB Singh,Fielder/Sub,2017.0,2017.0,Gujarat Lions
-440,ND Doshi,Bowler,2010.0,2011.0,Rajasthan Royals | Royal Challengers Bengaluru
-441,NJ Maddinson,Batter,2014.0,2015.0,Royal Challengers Bengaluru
-442,NJ Rimmington,Batter,2011.0,2011.0,Punjab Kings
-443,NK Patel,Batter,2008.0,2009.0,Rajasthan Royals
-444,NL McCullum,Batter,2011.0,2011.0,Pune Warriors
-445,NLTC Perera,All-Rounder,2010.0,2016.0,Chennai Super Kings | Kochi Tuskers Kerala | Mumbai Indians | Punjab Kings | Rising Pune Supergiant | Sunrisers Hyderabad
-446,NM Coulter-Nile,All-Rounder,2013.0,2022.0,Delhi Capitals | Kolkata Knight Riders | Mumbai Indians | Rajasthan Royals
-447,NS Naik,Batter,2016.0,2020.0,Kolkata Knight Riders | Punjab Kings
-448,NT Ellis,Bowler,2021.0,2024.0,Punjab Kings
-449,NV Ojha,Batter,2009.0,2018.0,Delhi Capitals | Rajasthan Royals | Sunrisers Hyderabad
-450,Naman Dhir,Batter,2024.0,2024.0,Mumbai Indians
-451,Navdeep Saini,Bowler,2019.0,2023.0,Rajasthan Royals | Royal Challengers Bengaluru
-452,Naveen-ul-Haq,Bowler,2023.0,2024.0,Lucknow Super Giants
-453,Nithish Kumar Reddy,Batter,2023.0,2024.0,Sunrisers Hyderabad
-454,Noor Ahmad,Bowler,2023.0,2024.0,Gujarat Titans
-455,O Thomas,Bowler,2019.0,2019.0,Rajasthan Royals
-456,OA Shah,Batter,2010.0,2013.0,Kochi Tuskers Kerala | Kolkata Knight Riders | Rajasthan Royals
-457,OC McCoy,Bowler,2022.0,2023.0,Rajasthan Royals
-458,OF Smith,Batter,2022.0,2022.0,Punjab Kings
-459,P Amarnath,Bowler,2008.0,2008.0,Chennai Super Kings
-460,P Awana,Bowler,2012.0,2014.0,Punjab Kings
-461,P Chopra,Batter,2018.0,2018.0,Rajasthan Royals
-462,P Dogra,Batter,2010.0,2013.0,Kolkata Knight Riders | Punjab Kings | Rajasthan Royals
-463,P Dubey,Bowler,2020.0,2023.0,Delhi Capitals
-464,P Kumar,All-Rounder,2008.0,2017.0,Gujarat Lions | Mumbai Indians | Punjab Kings | Royal Challengers Bengaluru | Sunrisers Hyderabad
-465,P Negi,All-Rounder,2012.0,2019.0,Chennai Super Kings | Delhi Capitals | Royal Challengers Bengaluru
-466,P Parameswaran,Bowler,2011.0,2012.0,Kochi Tuskers Kerala | Royal Challengers Bengaluru
-467,P Prasanth,Fielder/Sub,2011.0,2011.0,Kochi Tuskers Kerala
-468,P Ray Barman,Batter,2019.0,2019.0,Royal Challengers Bengaluru
-469,P Sahu,Bowler,2016.0,2016.0,Punjab Kings
-470,P Simran Singh,Batter,2019.0,2024.0,Punjab Kings
-471,P Suyal,Bowler,2013.0,2015.0,Mumbai Indians
-472,PA Patel,Batter,2008.0,2019.0,Chennai Super Kings | Deccan Chargers | Kochi Tuskers Kerala | Mumbai Indians | Royal Challengers Bengaluru | Sunrisers Hyderabad
-473,PA Reddy,Batter,2012.0,2013.0,Deccan Chargers | Sunrisers Hyderabad
-474,PBB Rajapaksa,Batter,2022.0,2023.0,Punjab Kings
-475,PC Valthaty,All-Rounder,2009.0,2013.0,Punjab Kings | Rajasthan Royals
-476,PD Collingwood,Batter,2010.0,2010.0,Delhi Capitals
-477,PD Salt,Batter,2023.0,2024.0,Delhi Capitals | Kolkata Knight Riders
-478,PH Solanki,Fielder/Sub,2022.0,2022.0,Chennai Super Kings
-479,PJ Cummins,All-Rounder,2014.0,2024.0,Delhi Capitals | Kolkata Knight Riders | Sunrisers Hyderabad
-480,PJ Sangwan,All-Rounder,2008.0,2022.0,Delhi Capitals | Gujarat Lions | Gujarat Titans | Kolkata Knight Riders | Mumbai Indians
-481,PK Garg,Batter,2020.0,2023.0,Delhi Capitals | Sunrisers Hyderabad
-482,PM Sarvesh Kumar,Batter,2008.0,2008.0,Deccan Chargers
-483,PN Mankad,Batter,2022.0,2023.0,Lucknow Super Giants | Punjab Kings
-484,PP Chawla,All-Rounder,2008.0,2024.0,Chennai Super Kings | Kolkata Knight Riders | Mumbai Indians | Punjab Kings
-485,PP Ojha,All-Rounder,2008.0,2015.0,Deccan Chargers | Mumbai Indians
-486,PP Shaw,Batter,2018.0,2024.0,Delhi Capitals
-487,PR Shah,Batter,2008.0,2011.0,Mumbai Indians | Rajasthan Royals
-488,PSP Handscomb,Batter,2016.0,2016.0,Rising Pune Supergiant
-489,PV Tambe,Bowler,2013.0,2016.0,Gujarat Lions | Rajasthan Royals
-490,PVD Chameera,Bowler,2022.0,2024.0,Kolkata Knight Riders | Lucknow Super Giants
-491,PWH de Silva,All-Rounder,2021.0,2023.0,Royal Challengers Bengaluru
-492,Pankaj Singh,Bowler,2008.0,2012.0,Rajasthan Royals | Royal Challengers Bengaluru
-493,Parvez Rasool,Bowler,2013.0,2016.0,Pune Warriors | Royal Challengers Bengaluru | Sunrisers Hyderabad
-494,Q de Kock,Batter,2013.0,2024.0,Delhi Capitals | Lucknow Super Giants | Mumbai Indians | Royal Challengers Bengaluru | Sunrisers Hyderabad
-495,R Ashwin,All-Rounder,2009.0,2024.0,Chennai Super Kings | Delhi Capitals | Punjab Kings | Rajasthan Royals | Rising Pune Supergiant
-496,R Bhatia,All-Rounder,2008.0,2017.0,Delhi Capitals | Kolkata Knight Riders | Rajasthan Royals | Rising Pune Supergiant
-497,R Bishnoi,Batter,2009.0,2009.0,Royal Challengers Bengaluru
-498,R Dhawan,All-Rounder,2013.0,2024.0,Mumbai Indians | Punjab Kings
-499,R Dravid,Batter,2008.0,2013.0,Rajasthan Royals | Royal Challengers Bengaluru
-500,R Goyal,Fielder/Sub,2023.0,2023.0,Mumbai Indians
-501,R McLaren,All-Rounder,2010.0,2013.0,Kolkata Knight Riders | Mumbai Indians | Punjab Kings
-502,R Ninan,Batter,2011.0,2011.0,Royal Challengers Bengaluru
-503,R Parag,All-Rounder,2019.0,2024.0,Rajasthan Royals
-504,R Powell,Batter,2022.0,2024.0,Delhi Capitals | Rajasthan Royals
-505,R Rampaul,Bowler,2013.0,2014.0,Royal Challengers Bengaluru
-506,R Ravindra,Batter,2024.0,2024.0,Chennai Super Kings
-507,R Sai Kishore,Bowler,2022.0,2024.0,Gujarat Titans
-508,R Sanjay Yadav,Batter,2022.0,2022.0,Mumbai Indians
-509,R Sathish,All-Rounder,2010.0,2016.0,Kolkata Knight Riders | Mumbai Indians | Punjab Kings
-510,R Sharma,All-Rounder,2010.0,2014.0,Deccan Chargers | Delhi Capitals | Pune Warriors
-511,R Shepherd,Batter,2022.0,2024.0,Lucknow Super Giants | Mumbai Indians | Sunrisers Hyderabad
-512,R Shukla,Bowler,2012.0,2014.0,Delhi Capitals | Mumbai Indians | Rajasthan Royals
-513,R Tewatia,All-Rounder,2014.0,2024.0,Delhi Capitals | Gujarat Titans | Punjab Kings | Rajasthan Royals
-514,R Vinay Kumar,All-Rounder,2008.0,2018.0,Kochi Tuskers Kerala | Kolkata Knight Riders | Mumbai Indians | Royal Challengers Bengaluru
-515,RA Bawa,Batter,2022.0,2022.0,Punjab Kings
-516,RA Jadeja,All-Rounder,2008.0,2024.0,Chennai Super Kings | Gujarat Lions | Kochi Tuskers Kerala | Rajasthan Royals
-517,RA Shaikh,Fielder/Sub,2009.0,2009.0,Mumbai Indians
-518,RA Tripathi,Batter,2017.0,2024.0,Kolkata Knight Riders | Rajasthan Royals | Rising Pune Supergiant | Sunrisers Hyderabad
-519,RD Chahar,All-Rounder,2017.0,2024.0,Mumbai Indians | Punjab Kings | Rising Pune Supergiant
-520,RD Gaikwad,Batter,2020.0,2024.0,Chennai Super Kings
-521,RE Levi,Batter,2012.0,2012.0,Mumbai Indians
-522,RE van der Merwe,All-Rounder,2009.0,2013.0,Delhi Capitals | Royal Challengers Bengaluru
-523,RG More,Batter,2015.0,2015.0,Chennai Super Kings
-524,RG Sharma,All-Rounder,2008.0,2024.0,Deccan Chargers | Mumbai Indians
-525,RJ Gleeson,Batter,2024.0,2024.0,Chennai Super Kings
-526,RJ Harris,All-Rounder,2009.0,2013.0,Deccan Chargers | Punjab Kings
-527,RJ Peterson,Batter,2012.0,2012.0,Mumbai Indians
-528,RJ Quiney,Batter,2009.0,2009.0,Rajasthan Royals
-529,RJW Topley,Bowler,2023.0,2024.0,Royal Challengers Bengaluru
-530,RK Bhui,Batter,2018.0,2024.0,Delhi Capitals | Sunrisers Hyderabad
-531,RK Singh,Batter,2018.0,2024.0,Kolkata Knight Riders
-532,RM Patidar,Batter,2021.0,2024.0,Royal Challengers Bengaluru
-533,RN ten Doeschate,All-Rounder,2011.0,2015.0,Kolkata Knight Riders
-534,RP Meredith,Bowler,2021.0,2023.0,Mumbai Indians | Punjab Kings
-535,RP Singh,All-Rounder,2008.0,2016.0,Deccan Chargers | Kochi Tuskers Kerala | Mumbai Indians | Rising Pune Supergiant | Royal Challengers Bengaluru
-536,RR Bhatkal,Batter,2012.0,2012.0,Royal Challengers Bengaluru
-537,RR Bose,Fielder/Sub,2009.0,2009.0,Punjab Kings
-538,RR Pant,Batter,2016.0,2024.0,Delhi Capitals
-539,RR Powar,Bowler,2008.0,2012.0,Kochi Tuskers Kerala | Punjab Kings
-540,RR Raje,Bowler,2008.0,2009.0,Mumbai Indians
-541,RR Rossouw,Batter,2014.0,2024.0,Delhi Capitals | Punjab Kings | Royal Challengers Bengaluru
-542,RR Sarwan,Batter,2008.0,2008.0,Punjab Kings
-543,RS Bopara,All-Rounder,2009.0,2015.0,Punjab Kings | Sunrisers Hyderabad
-544,RS Gavaskar,Batter,2010.0,2010.0,Kolkata Knight Riders
-545,RS Hangargekar,Fielder/Sub,2023.0,2023.0,Chennai Super Kings
-546,RS Sodhi,Batter,2010.0,2010.0,Punjab Kings
-547,RT Ponting,Batter,2008.0,2013.0,Kolkata Knight Riders | Mumbai Indians
-548,RV Gomez,Batter,2011.0,2013.0,Kochi Tuskers Kerala | Pune Warriors
-549,RV Patel,Batter,2021.0,2023.0,Delhi Capitals
-550,RV Uthappa,Batter,2008.0,2022.0,Chennai Super Kings | Kolkata Knight Riders | Mumbai Indians | Pune Warriors | Rajasthan Royals | Royal Challengers Bengaluru
-551,RW Price,Fielder/Sub,2011.0,2011.0,Mumbai Indians
-552,Rahmanullah Gurbaz,Batter,2023.0,2024.0,Kolkata Knight Riders
-553,Ramandeep Singh,Batter,2022.0,2024.0,Kolkata Knight Riders | Mumbai Indians
-554,Rashid Khan,All-Rounder,2017.0,2024.0,Gujarat Titans | Sunrisers Hyderabad
-555,Rasikh Salam,Bowler,2019.0,2024.0,Delhi Capitals | Kolkata Knight Riders | Mumbai Indians
-556,Ravi Bishnoi,All-Rounder,2020.0,2024.0,Lucknow Super Giants | Punjab Kings
-557,S Anirudha,Batter,2008.0,2014.0,Chennai Super Kings | Sunrisers Hyderabad
-558,S Aravind,All-Rounder,2011.0,2017.0,Royal Challengers Bengaluru
-559,S Badree,Bowler,2013.0,2017.0,Chennai Super Kings | Rajasthan Royals | Royal Challengers Bengaluru
-560,S Badrinath,Batter,2008.0,2013.0,Chennai Super Kings
-561,S Chanderpaul,Batter,2008.0,2008.0,Royal Challengers Bengaluru
-562,S Dhawan,Batter,2008.0,2024.0,Deccan Chargers | Delhi Capitals | Mumbai Indians | Punjab Kings | Sunrisers Hyderabad
-563,S Dube,All-Rounder,2019.0,2024.0,Chennai Super Kings | Rajasthan Royals | Royal Challengers Bengaluru
-564,S Gopal,All-Rounder,2014.0,2024.0,Mumbai Indians | Rajasthan Royals | Sunrisers Hyderabad
-565,S Joseph,Fielder/Sub,2024.0,2024.0,Lucknow Super Giants
-566,S Kaul,Bowler,2013.0,2022.0,Delhi Capitals | Royal Challengers Bengaluru | Sunrisers Hyderabad
-567,S Kaushik,Bowler,2016.0,2017.0,Gujarat Lions
-568,S Ladda,Bowler,2010.0,2016.0,Delhi Capitals | Gujarat Lions | Kolkata Knight Riders
-569,S Lamichhane,Bowler,2018.0,2019.0,Delhi Capitals
-570,S Midhun,Fielder/Sub,2019.0,2019.0,Rajasthan Royals
-571,S Nadeem,All-Rounder,2011.0,2021.0,Delhi Capitals | Sunrisers Hyderabad
-572,S Narwal,Bowler,2010.0,2013.0,Kolkata Knight Riders | Rajasthan Royals
-573,S Rana,Batter,2011.0,2014.0,Pune Warriors | Royal Challengers Bengaluru
-574,S Randiv,Bowler,2011.0,2011.0,Chennai Super Kings
-575,S Sandeep Warrier,Bowler,2019.0,2024.0,Gujarat Titans | Kolkata Knight Riders
-576,S Sohal,Batter,2008.0,2011.0,Deccan Chargers | Punjab Kings
-577,S Sreesanth,All-Rounder,2008.0,2013.0,Kochi Tuskers Kerala | Punjab Kings | Rajasthan Royals
-578,S Sriram,Batter,2010.0,2011.0,Delhi Capitals | Royal Challengers Bengaluru
-579,S Tyagi,Bowler,2009.0,2010.0,Chennai Super Kings
-580,S Vidyut,Batter,2008.0,2008.0,Chennai Super Kings
-581,SA Abbott,Batter,2015.0,2022.0,Royal Challengers Bengaluru | Sunrisers Hyderabad
-582,SA Asnodkar,Batter,2008.0,2011.0,Rajasthan Royals
-583,SA Yadav,Batter,2012.0,2024.0,Kolkata Knight Riders | Mumbai Indians
-584,SB Bangar,Bowler,2008.0,2009.0,Deccan Chargers | Kolkata Knight Riders
-585,SB Dubey,Batter,2024.0,2024.0,Rajasthan Royals
-586,SB Jakati,Bowler,2009.0,2017.0,Chennai Super Kings | Gujarat Lions | Royal Challengers Bengaluru
-587,SB Joshi,Bowler,2008.0,2008.0,Royal Challengers Bengaluru
-588,SB Styris,All-Rounder,2008.0,2011.0,Chennai Super Kings | Deccan Chargers
-589,SB Wagh,Bowler,2010.0,2011.0,Pune Warriors | Rajasthan Royals
-590,SC Ganguly,All-Rounder,2008.0,2012.0,Kolkata Knight Riders | Pune Warriors
-591,SC Kuggeleijn,Fielder/Sub,2019.0,2019.0,Chennai Super Kings
-592,SD Chitnis,Batter,2008.0,2012.0,Mumbai Indians | Punjab Kings | Rajasthan Royals
-593,SD Hope,Batter,2024.0,2024.0,Delhi Capitals
-594,SD Lad,Batter,2019.0,2019.0,Mumbai Indians
-595,SE Bond,Bowler,2010.0,2010.0,Kolkata Knight Riders
-596,SE Marsh,Batter,2008.0,2017.0,Punjab Kings
-597,SE Rutherford,Batter,2019.0,2022.0,Delhi Capitals | Royal Challengers Bengaluru
-598,SH Johnson,Bowler,2024.0,2024.0,Gujarat Titans
-599,SJ Srivastava,Bowler,2010.0,2011.0,Punjab Kings
-600,SK Raina,All-Rounder,2008.0,2021.0,Chennai Super Kings | Gujarat Lions
-601,SK Rasheed,Fielder/Sub,,,
-602,SK Trivedi,All-Rounder,2008.0,2013.0,Rajasthan Royals
-603,SK Warne,All-Rounder,2008.0,2011.0,Rajasthan Royals
-604,SL Malinga,All-Rounder,2009.0,2019.0,Mumbai Indians
-605,SM Boland,Fielder/Sub,2016.0,2016.0,Rising Pune Supergiant
-606,SM Curran,All-Rounder,2019.0,2024.0,Chennai Super Kings | Punjab Kings
-607,SM Harwood,Bowler,2009.0,2009.0,Rajasthan Royals
-608,SM Katich,Batter,2008.0,2009.0,Punjab Kings
-609,SM Pollock,Bowler,2008.0,2008.0,Mumbai Indians
-610,SMSM Senanayake,Bowler,2013.0,2013.0,Kolkata Knight Riders
-611,SN Khan,Batter,2015.0,2023.0,Delhi Capitals | Punjab Kings | Royal Challengers Bengaluru
-612,SN Thakur,All-Rounder,2015.0,2024.0,Chennai Super Kings | Delhi Capitals | Kolkata Knight Riders | Punjab Kings | Rising Pune Supergiant
-613,SO Hetmyer,Batter,2019.0,2024.0,Delhi Capitals | Rajasthan Royals | Royal Challengers Bengaluru
-614,SP Fleming,Batter,2008.0,2008.0,Chennai Super Kings
-615,SP Goswami,Batter,2008.0,2020.0,Kolkata Knight Riders | Rajasthan Royals | Royal Challengers Bengaluru | Sunrisers Hyderabad
-616,SP Jackson,Batter,2017.0,2022.0,Kolkata Knight Riders
-617,SP Narine,All-Rounder,2012.0,2024.0,Kolkata Knight Riders
-618,SPD Smith,Batter,2012.0,2021.0,Delhi Capitals | Pune Warriors | Rajasthan Royals | Rising Pune Supergiant
-619,SR Tendulkar,Batter,2008.0,2013.0,Mumbai Indians
-620,SR Watson,All-Rounder,2008.0,2020.0,Chennai Super Kings | Rajasthan Royals | Royal Challengers Bengaluru
-621,SS Agarwal,Fielder/Sub,2017.0,2017.0,Gujarat Lions
-622,SS Cottrell,Bowler,2020.0,2020.0,Punjab Kings
-623,SS Iyer,Batter,2015.0,2024.0,Delhi Capitals | Kolkata Knight Riders
-624,SS Mundhe,Fielder/Sub,2011.0,2011.0,Pune Warriors
-625,SS Prabhudessai,Batter,2022.0,2024.0,Royal Challengers Bengaluru
-626,SS Sarkar,Fielder/Sub,2009.0,2009.0,Kolkata Knight Riders
-627,SS Shaikh,Batter,2009.0,2009.0,Kolkata Knight Riders
-628,SS Tiwary,Batter,2008.0,2021.0,Delhi Capitals | Mumbai Indians | Rising Pune Supergiant | Royal Challengers Bengaluru
-629,SSB Magala,Fielder/Sub,2023.0,2023.0,Chennai Super Kings
-630,ST Jayasuriya,All-Rounder,2008.0,2010.0,Mumbai Indians
-631,STR Binny,All-Rounder,2010.0,2019.0,Mumbai Indians | Rajasthan Royals | Royal Challengers Bengaluru
-632,SV Samson,Batter,2013.0,2024.0,Delhi Capitals | Rajasthan Royals
-633,SW Billings,Batter,2016.0,2022.0,Chennai Super Kings | Delhi Capitals | Kolkata Knight Riders
-634,SW Tait,Bowler,2010.0,2013.0,Rajasthan Royals
-635,SZ Mulani,Batter,2024.0,2024.0,Mumbai Indians
-636,Sachin Baby,Batter,2013.0,2021.0,Rajasthan Royals | Royal Challengers Bengaluru
-637,Salman Butt,Batter,2008.0,2008.0,Kolkata Knight Riders
-638,Sameer Rizvi,Batter,2024.0,2024.0,Chennai Super Kings
-639,Sandeep Sharma,All-Rounder,2013.0,2024.0,Punjab Kings | Rajasthan Royals | Sunrisers Hyderabad
-640,Sanvir Singh,Batter,2023.0,2024.0,Sunrisers Hyderabad
-641,Saurav Chauhan,Batter,2024.0,2024.0,Royal Challengers Bengaluru
-642,Shahbaz Ahmed,All-Rounder,2020.0,2024.0,Royal Challengers Bengaluru | Sunrisers Hyderabad
-643,Shahid Afridi,Bowler,2008.0,2008.0,Deccan Chargers
-644,Shakib Al Hasan,All-Rounder,2011.0,2021.0,Kolkata Knight Riders | Sunrisers Hyderabad
-645,Shashank Singh,Batter,2022.0,2024.0,Punjab Kings | Sunrisers Hyderabad
-646,Shivam Mavi,All-Rounder,2018.0,2022.0,Kolkata Knight Riders
-647,Shivam Sharma,Bowler,2014.0,2015.0,Punjab Kings
-648,Shivam Singh,Batter,2024.0,2024.0,Punjab Kings
-649,Shoaib Ahmed,Bowler,2009.0,2009.0,Deccan Chargers
-650,Shoaib Akhtar,Bowler,2008.0,2008.0,Kolkata Knight Riders
-651,Shoaib Malik,Batter,2008.0,2008.0,Delhi Capitals
-652,Shubman Gill,Batter,2018.0,2024.0,Gujarat Titans | Kolkata Knight Riders
-653,Sikandar Raza,Batter,2023.0,2024.0,Punjab Kings
-654,Simarjeet Singh,Bowler,2022.0,2024.0,Chennai Super Kings
-655,Sohail Tanvir,Bowler,2008.0,2008.0,Rajasthan Royals
-656,Sonu Yadav,Fielder/Sub,,,
-657,Subhransu Senapati,Fielder/Sub,,,
-658,Sumit Kumar,Batter,2024.0,2024.0,Delhi Capitals
-659,Sunny Gupta,Batter,2012.0,2012.0,Delhi Capitals
-660,Sunny Singh,Batter,2011.0,2011.0,Punjab Kings
-661,Suyash Sharma,Bowler,2023.0,2024.0,Kolkata Knight Riders
-662,Swapnil Singh,Bowler,2016.0,2024.0,Lucknow Super Giants | Punjab Kings | Royal Challengers Bengaluru
-663,T Banton,Batter,2020.0,2020.0,Kolkata Knight Riders
-664,T Henderson,Batter,2009.0,2009.0,Rajasthan Royals
-665,T Kohler-Cadmore,Batter,2024.0,2024.0,Rajasthan Royals
-666,T Kohli,Batter,2008.0,2009.0,Punjab Kings | Rajasthan Royals
-667,T Mishra,Fielder/Sub,,,
-668,T Natarajan,Bowler,2017.0,2024.0,Punjab Kings | Sunrisers Hyderabad
-669,T Shamsi,Bowler,2016.0,2021.0,Rajasthan Royals | Royal Challengers Bengaluru
-670,T Stubbs,Batter,2022.0,2024.0,Delhi Capitals | Mumbai Indians
-671,T Taibu,Batter,2008.0,2008.0,Kolkata Knight Riders
-672,T Thushara,Bowler,2009.0,2010.0,Chennai Super Kings
-673,TA Boult,All-Rounder,2015.0,2024.0,Delhi Capitals | Kolkata Knight Riders | Mumbai Indians | Rajasthan Royals | Sunrisers Hyderabad
-674,TD Paine,Batter,2011.0,2011.0,Pune Warriors
-675,TG Southee,All-Rounder,2011.0,2023.0,Chennai Super Kings | Kolkata Knight Riders | Mumbai Indians | Rajasthan Royals | Royal Challengers Bengaluru
-676,TH David,Batter,2021.0,2024.0,Mumbai Indians | Royal Challengers Bengaluru
-677,TK Curran,All-Rounder,2018.0,2021.0,Delhi Capitals | Kolkata Knight Riders | Rajasthan Royals
-678,TL Seifert,Batter,2021.0,2022.0,Delhi Capitals | Kolkata Knight Riders
-679,TL Suman,All-Rounder,2009.0,2013.0,Deccan Chargers | Mumbai Indians | Pune Warriors
-680,TM Dilshan,All-Rounder,2008.0,2013.0,Delhi Capitals | Royal Challengers Bengaluru
-681,TM Head,Batter,2016.0,2024.0,Royal Challengers Bengaluru | Sunrisers Hyderabad
-682,TM Srivastava,Batter,2008.0,2009.0,Punjab Kings
-683,TP Sudhindra,Bowler,2012.0,2012.0,Deccan Chargers
-684,TR Birt,Batter,2011.0,2011.0,Delhi Capitals
-685,TS Mills,Bowler,2017.0,2022.0,Mumbai Indians | Royal Challengers Bengaluru
-686,TU Deshpande,Bowler,2020.0,2024.0,Chennai Super Kings | Delhi Capitals
-687,Tanay Thyagarajan,Fielder/Sub,,,
-688,Tanush Kotian,Batter,2024.0,2024.0,Rajasthan Royals
-689,Tejas Baroka,Fielder/Sub,2017.0,2017.0,Gujarat Lions
-690,Tilak Varma,Batter,2022.0,2024.0,Mumbai Indians
-691,U Kaul,Batter,2008.0,2008.0,Punjab Kings
-692,UA Birla,Batter,2013.0,2013.0,Pune Warriors
-693,UBT Chand,Batter,2011.0,2016.0,Delhi Capitals | Mumbai Indians | Rajasthan Royals
-694,UT Khawaja,Batter,2016.0,2016.0,Rising Pune Supergiant
-695,UT Yadav,All-Rounder,2010.0,2024.0,Delhi Capitals | Gujarat Titans | Kolkata Knight Riders | Royal Challengers Bengaluru
-696,Umar Gul,Bowler,2008.0,2008.0,Kolkata Knight Riders
-697,Umran Malik,Bowler,2021.0,2024.0,Sunrisers Hyderabad
-698,V Kaverappa,Fielder/Sub,2024.0,2024.0,Punjab Kings
-699,V Kohli,All-Rounder,2008.0,2024.0,Royal Challengers Bengaluru
-700,V Pratap Singh,Bowler,2012.0,2012.0,Deccan Chargers
-701,V Sehwag,All-Rounder,2008.0,2015.0,Delhi Capitals | Punjab Kings
-702,V Shankar,All-Rounder,2014.0,2024.0,Chennai Super Kings | Delhi Capitals | Gujarat Titans | Sunrisers Hyderabad
-703,V Viyaskanth,Bowler,2024.0,2024.0,Sunrisers Hyderabad
-704,VG Arora,Bowler,2022.0,2024.0,Kolkata Knight Riders | Punjab Kings
-705,VH Zol,Batter,2014.0,2014.0,Royal Challengers Bengaluru
-706,VR Aaron,All-Rounder,2011.0,2022.0,Delhi Capitals | Gujarat Titans | Punjab Kings | Rajasthan Royals | Royal Challengers Bengaluru
-707,VR Iyer,Batter,2021.0,2024.0,Kolkata Knight Riders
-708,VRV Singh,Bowler,2008.0,2010.0,Punjab Kings
-709,VS Malik,Bowler,2009.0,2014.0,Punjab Kings | Rajasthan Royals
-710,VS Yeligati,Batter,2008.0,2008.0,Mumbai Indians
-711,VVS Laxman,Batter,2008.0,2011.0,Deccan Chargers | Kochi Tuskers Kerala
-712,VY Mahesh,Bowler,2008.0,2012.0,Chennai Super Kings | Delhi Capitals
-713,Vijaykumar Vyshak,Bowler,2023.0,2024.0,Royal Challengers Bengaluru
-714,Virat Singh,Batter,2021.0,2021.0,Sunrisers Hyderabad
-715,Vishnu Vinod,Batter,2017.0,2023.0,Mumbai Indians | Royal Challengers Bengaluru
-716,Vivrant Sharma,Batter,2023.0,2023.0,Sunrisers Hyderabad
-717,W Jaffer,Batter,2008.0,2009.0,Royal Challengers Bengaluru
-718,WA Mota,Batter,2008.0,2009.0,Punjab Kings
-719,WD Parnell,All-Rounder,2011.0,2023.0,Delhi Capitals | Pune Warriors | Royal Challengers Bengaluru
-720,WG Jacks,Batter,2024.0,2024.0,Royal Challengers Bengaluru
-721,WP Saha,Batter,2008.0,2024.0,Chennai Super Kings | Gujarat Titans | Kolkata Knight Riders | Punjab Kings | Sunrisers Hyderabad
-722,WPUJC Vaas,All-Rounder,2008.0,2010.0,Deccan Chargers
-723,Washington Sundar,All-Rounder,2017.0,2024.0,Rising Pune Supergiant | Royal Challengers Bengaluru | Sunrisers Hyderabad
-724,X Thalaivan Sargunam,Batter,2013.0,2013.0,Sunrisers Hyderabad
-725,Y Gnaneswara Rao,Batter,2011.0,2011.0,Kochi Tuskers Kerala
-726,Y Nagar,Batter,2009.0,2012.0,Delhi Capitals
-727,Y Prithvi Raj,Batter,2019.0,2019.0,Kolkata Knight Riders
-728,Y Venugopal Rao,All-Rounder,2008.0,2014.0,Deccan Chargers | Delhi Capitals | Sunrisers Hyderabad
-729,YA Abdulla,Bowler,2009.0,2010.0,Punjab Kings
-730,YBK Jaiswal,Batter,2020.0,2024.0,Rajasthan Royals
-731,YK Pathan,All-Rounder,2008.0,2019.0,Kolkata Knight Riders | Rajasthan Royals | Sunrisers Hyderabad
-732,YS Chahal,All-Rounder,2013.0,2024.0,Mumbai Indians | Rajasthan Royals | Royal Challengers Bengaluru
-733,YV Dhull,Batter,2023.0,2023.0,Delhi Capitals
-734,YV Takawale,Batter,2008.0,2014.0,Mumbai Indians | Royal Challengers Bengaluru
-735,Yash Dayal,Bowler,2022.0,2024.0,Gujarat Titans | Royal Challengers Bengaluru
-736,Yash Thakur,Bowler,2023.0,2024.0,Lucknow Super Giants
-737,Yashpal Singh,Batter,2009.0,2009.0,Kolkata Knight Riders
-738,Younis Khan,Batter,2008.0,2008.0,Rajasthan Royals
-739,Yudhvir Singh,Bowler,2023.0,2024.0,Lucknow Super Giants
-740,Yuvraj Singh,All-Rounder,2008.0,2019.0,Delhi Capitals | Mumbai Indians | Pune Warriors | Punjab Kings | Royal Challengers Bengaluru | Sunrisers Hyderabad
-741,Z Khan,All-Rounder,2008.0,2017.0,Delhi Capitals | Mumbai Indians | Royal Challengers Bengaluru
+1,A Ashish Reddy,All-Rounder,2012,2016,Deccan Chargers | Sunrisers Hyderabad
+2,A Badoni,Batter,2022,2024,Lucknow Super Giants
+3,A Chandila,Bowler,2012,2013,Rajasthan Royals
+4,A Chopra,Batter,2008,2009,Kolkata Knight Riders
+5,A Choudhary,Bowler,2017,2017,Royal Challengers Bengaluru
+6,A Dananjaya,Batter,2018,2018,Mumbai Indians
+7,A Flintoff,Batter,2009,2009,Chennai Super Kings
+8,A Kamboj,Bowler,2024,2024,Mumbai Indians
+9,A Kumble,All-Rounder,2008,2010,Royal Challengers Bengaluru
+10,A Manohar,Batter,2022,2024,Gujarat Titans
+11,A Mishra,All-Rounder,2008,2024,Deccan Chargers | Delhi Capitals | Lucknow Super Giants | Sunrisers Hyderabad
+12,A Mithun,Bowler,2009,2013,Royal Challengers Bengaluru
+13,A Mukund,Batter,2008,2013,Chennai Super Kings | Royal Challengers Bengaluru
+14,A Nehra,All-Rounder,2008,2017,Chennai Super Kings | Delhi Capitals | Mumbai Indians | Pune Warriors | Sunrisers Hyderabad
+15,A Nel,Fielder/Sub,2008,2008,Mumbai Indians
+16,A Nortje,All-Rounder,2020,2024,Delhi Capitals
+17,A Raghuvanshi,Batter,2024,2024,Kolkata Knight Riders
+18,A Singh,Bowler,2009,2012,Rajasthan Royals
+19,A Symonds,All-Rounder,2008,2011,Deccan Chargers | Mumbai Indians
+20,A Tomar,Batter,2022,2022,Kolkata Knight Riders
+21,A Uniyal,Batter,2010,2010,Rajasthan Royals
+22,A Zampa,Bowler,2016,2023,Rajasthan Royals | Rising Pune Supergiant | Royal Challengers Bengaluru
+23,AA Bilakhia,Batter,2009,2010,Deccan Chargers
+24,AA Chavan,Bowler,2011,2013,Rajasthan Royals
+25,AA Jhunjhunwala,All-Rounder,2010,2012,Deccan Chargers | Pune Warriors | Rajasthan Royals
+26,AA Kazi,Fielder/Sub,2011,2011,Royal Challengers Bengaluru
+27,AA Kulkarni,Batter,2024,2024,Lucknow Super Giants
+28,AA Noffke,Batter,2008,2008,Royal Challengers Bengaluru
+29,AB Agarkar,All-Rounder,2008,2013,Delhi Capitals | Kolkata Knight Riders
+30,AB Barath,Batter,2010,2010,Punjab Kings
+31,AB Dinda,All-Rounder,2008,2017,Delhi Capitals | Kolkata Knight Riders | Pune Warriors | Rising Pune Supergiant | Royal Challengers Bengaluru
+32,AB McDonald,Bowler,2009,2013,Delhi Capitals | Royal Challengers Bengaluru
+33,AB de Villiers,Batter,2008,2021,Delhi Capitals | Royal Challengers Bengaluru
+34,AC Blizzard,Batter,2011,2012,Mumbai Indians
+35,AC Gilchrist,Batter,2008,2013,Deccan Chargers | Punjab Kings
+36,AC Thomas,Bowler,2011,2012,Pune Warriors
+37,AC Voges,Batter,2010,2010,Rajasthan Royals
+38,AD Hales,Batter,2018,2018,Sunrisers Hyderabad
+39,AD Mascarenhas,All-Rounder,2008,2013,Punjab Kings | Rajasthan Royals
+40,AD Mathews,All-Rounder,2009,2017,Delhi Capitals | Kolkata Knight Riders | Pune Warriors
+41,AD Nath,Batter,2016,2019,Gujarat Lions | Punjab Kings | Royal Challengers Bengaluru
+42,AD Russell,All-Rounder,2012,2024,Delhi Capitals | Kolkata Knight Riders
+43,AF Milne,Bowler,2016,2022,Chennai Super Kings | Mumbai Indians | Royal Challengers Bengaluru
+44,AG Murtaza,Bowler,2010,2013,Mumbai Indians | Pune Warriors
+45,AG Paunikar,Batter,2010,2011,Rajasthan Royals
+46,AJ Finch,Batter,2010,2022,Delhi Capitals | Gujarat Lions | Kolkata Knight Riders | Mumbai Indians | Pune Warriors | Punjab Kings | Rajasthan Royals | Royal Challengers Bengaluru | Sunrisers Hyderabad
+47,AJ Hosein,Batter,2023,2023,Sunrisers Hyderabad
+48,AJ Turner,Batter,2019,2024,Lucknow Super Giants | Rajasthan Royals
+49,AJ Tye,All-Rounder,2017,2022,Gujarat Lions | Lucknow Super Giants | Punjab Kings | Rajasthan Royals
+50,AK Markram,All-Rounder,2021,2024,Punjab Kings | Sunrisers Hyderabad
+51,AL Menaria,All-Rounder,2011,2013,Rajasthan Royals
+52,AM Nayar,All-Rounder,2008,2014,Mumbai Indians | Pune Warriors | Punjab Kings | Rajasthan Royals
+53,AM Rahane,Batter,2008,2024,Chennai Super Kings | Delhi Capitals | Kolkata Knight Riders | Mumbai Indians | Rajasthan Royals | Rising Pune Supergiant
+54,AM Salvi,Bowler,2009,2011,Delhi Capitals
+55,AN Ahmed,Bowler,2010,2015,Mumbai Indians | Royal Challengers Bengaluru
+56,AN Ghosh,Batter,2009,2009,Kolkata Knight Riders
+57,AP Dole,Bowler,2010,2010,Rajasthan Royals
+58,AP Majumdar,Batter,2012,2012,Pune Warriors
+59,AP Tare,Batter,2010,2018,Delhi Capitals | Mumbai Indians | Sunrisers Hyderabad
+60,AR Bawne,Batter,2017,2017,Delhi Capitals
+61,AR Patel,All-Rounder,2013,2024,Delhi Capitals | Mumbai Indians | Punjab Kings
+62,AS Joseph,Bowler,2019,2024,Gujarat Titans | Mumbai Indians | Royal Challengers Bengaluru
+63,AS Rajpoot,Bowler,2013,2020,Chennai Super Kings | Kolkata Knight Riders | Punjab Kings | Rajasthan Royals
+64,AS Raut,Batter,2009,2011,Rajasthan Royals
+65,AS Roy,Bowler,2019,2024,Kolkata Knight Riders | Mumbai Indians
+66,AS Yadav,Batter,2008,2008,Deccan Chargers
+67,AT Carey,Batter,2020,2020,Delhi Capitals
+68,AT Rayudu,Batter,2010,2023,Chennai Super Kings | Mumbai Indians
+69,AU Rashid,Bowler,2021,2023,Punjab Kings | Sunrisers Hyderabad
+70,AUK Pathan,Batter,2011,2012,Royal Challengers Bengaluru
+71,AV Wankhade,Fielder/Sub,2014,2014,Mumbai Indians
+72,Abdul Basith,Batter,2023,2023,Rajasthan Royals
+73,Abdul Samad,Batter,2020,2024,Sunrisers Hyderabad
+74,Abdur Razzak,Batter,2008,2008,Royal Challengers Bengaluru
+75,Abhishek Sharma,All-Rounder,2018,2024,Delhi Capitals | Sunrisers Hyderabad
+76,Abishek Porel,Batter,2023,2024,Delhi Capitals
+77,Akash Deep,Bowler,2022,2024,Royal Challengers Bengaluru
+78,Akash Madhwal,Bowler,2023,2024,Mumbai Indians
+79,Akash Singh,Bowler,2021,2023,Chennai Super Kings | Rajasthan Royals
+80,Aman Hakim Khan,Batter,2022,2023,Delhi Capitals | Kolkata Knight Riders
+81,Anand Rajan,Bowler,2011,2013,Deccan Chargers | Sunrisers Hyderabad
+82,Anirudh Singh,Batter,2010,2010,Deccan Chargers
+83,Ankit Sharma,All-Rounder,2012,2018,Deccan Chargers | Rajasthan Royals | Rising Pune Supergiant | Sunrisers Hyderabad
+84,Ankit Soni,Bowler,2017,2017,Gujarat Lions
+85,Anmolpreet Singh,Batter,2019,2024,Mumbai Indians | Sunrisers Hyderabad
+86,Anuj Rawat,Batter,2021,2024,Rajasthan Royals | Royal Challengers Bengaluru
+87,Anureet Singh,Bowler,2009,2018,Kolkata Knight Riders | Punjab Kings | Rajasthan Royals
+88,Arjun Tendulkar,Bowler,2023,2024,Mumbai Indians
+89,Arshad Khan,Bowler,2023,2024,Lucknow Super Giants | Mumbai Indians
+90,Arshad Khan (2),Batter,2024,2024,Lucknow Super Giants
+91,Arshdeep Singh,All-Rounder,2019,2024,Punjab Kings
+92,Ashutosh Sharma,Batter,2024,2024,Punjab Kings
+93,Atharva Taide,Batter,2023,2024,Punjab Kings
+94,Avesh Khan,Bowler,2017,2024,Delhi Capitals | Lucknow Super Giants | Rajasthan Royals | Royal Challengers Bengaluru
+95,Azhar Mahmood,All-Rounder,2012,2015,Kolkata Knight Riders | Punjab Kings
+96,Azmatullah Omarzai,Bowler,2024,2024,Gujarat Titans
+97,B Akhil,All-Rounder,2008,2011,Kochi Tuskers Kerala | Royal Challengers Bengaluru
+98,B Aparajith,Fielder/Sub,2015,2015,Chennai Super Kings
+99,B Chipli,Batter,2008,2013,Deccan Chargers | Delhi Capitals | Royal Challengers Bengaluru
+100,B Geeves,Fielder/Sub,2008,2008,Delhi Capitals
+101,B Indrajith,Batter,2022,2022,Kolkata Knight Riders
+102,B Kumar,All-Rounder,2011,2024,Pune Warriors | Sunrisers Hyderabad
+103,B Laughlin,Bowler,2013,2018,Chennai Super Kings | Rajasthan Royals
+104,B Lee,All-Rounder,2008,2013,Kolkata Knight Riders | Punjab Kings
+105,B Sai Sudharsan,Batter,2022,2024,Gujarat Titans
+106,B Stanlake,Bowler,2017,2018,Royal Challengers Bengaluru | Sunrisers Hyderabad
+107,B Sumanth,Batter,2010,2010,Deccan Chargers
+108,BA Bhatt,Bowler,2011,2013,Punjab Kings
+109,BA Stokes,All-Rounder,2017,2023,Chennai Super Kings | Rajasthan Royals | Rising Pune Supergiant
+110,BAW Mendis,Bowler,2008,2013,Kolkata Knight Riders | Pune Warriors
+111,BB McCullum,Batter,2008,2018,Chennai Super Kings | Gujarat Lions | Kochi Tuskers Kerala | Kolkata Knight Riders | Royal Challengers Bengaluru
+112,BB Samantray,Batter,2012,2013,Deccan Chargers | Sunrisers Hyderabad
+113,BB Sran,Bowler,2015,2019,Mumbai Indians | Punjab Kings | Rajasthan Royals | Sunrisers Hyderabad
+114,BCJ Cutting,All-Rounder,2014,2019,Mumbai Indians | Rajasthan Royals | Sunrisers Hyderabad
+115,BE Hendricks,Bowler,2014,2015,Punjab Kings
+116,BJ Haddin,Batter,2011,2011,Kolkata Knight Riders
+117,BJ Hodge,All-Rounder,2008,2014,Kochi Tuskers Kerala | Kolkata Knight Riders | Rajasthan Royals
+118,BJ Rohrer,Batter,2013,2013,Delhi Capitals
+119,BMAJ Mendis,Batter,2013,2013,Delhi Capitals
+120,BR Dunk,Batter,2014,2014,Mumbai Indians
+121,BR Sharath,Batter,2024,2024,Gujarat Titans
+122,BW Hilfenhaus,Bowler,2012,2014,Chennai Super Kings
+123,Basil Thampi,Bowler,2017,2022,Gujarat Lions | Mumbai Indians | Sunrisers Hyderabad
+124,Bipul Sharma,All-Rounder,2010,2017,Punjab Kings | Sunrisers Hyderabad
+125,C Ganapathy,Fielder/Sub,2010,2010,Chennai Super Kings
+126,C Green,All-Rounder,2023,2024,Mumbai Indians | Royal Challengers Bengaluru
+127,C Madan,Batter,2010,2010,Mumbai Indians
+128,C Munro,Batter,2016,2019,Delhi Capitals | Kolkata Knight Riders
+129,C Nanda,Bowler,2009,2009,Mumbai Indians
+130,C Sakariya,Bowler,2021,2023,Delhi Capitals | Rajasthan Royals
+131,C de Grandhomme,All-Rounder,2017,2019,Kolkata Knight Riders | Royal Challengers Bengaluru
+132,CA Ingram,Batter,2011,2019,Delhi Capitals
+133,CA Lynn,Batter,2012,2021,Deccan Chargers | Kolkata Knight Riders | Mumbai Indians
+134,CA Pujara,Batter,2010,2014,Kolkata Knight Riders | Punjab Kings | Royal Challengers Bengaluru
+135,CH Gayle,All-Rounder,2009,2021,Kolkata Knight Riders | Punjab Kings | Royal Challengers Bengaluru
+136,CH Morris,All-Rounder,2013,2021,Chennai Super Kings | Delhi Capitals | Rajasthan Royals | Royal Challengers Bengaluru
+137,CJ Anderson,All-Rounder,2014,2018,Delhi Capitals | Mumbai Indians | Royal Challengers Bengaluru
+138,CJ Dala,Fielder/Sub,2018,2018,Delhi Capitals
+139,CJ Ferguson,Batter,2011,2012,Pune Warriors
+140,CJ Green,Fielder/Sub,2020,2020,Kolkata Knight Riders
+141,CJ Jordan,All-Rounder,2016,2023,Chennai Super Kings | Mumbai Indians | Punjab Kings | Royal Challengers Bengaluru | Sunrisers Hyderabad
+142,CJ McKay,Batter,2012,2012,Mumbai Indians
+143,CK Kapugedera,Batter,2008,2008,Chennai Super Kings
+144,CK Langeveldt,Bowler,2009,2011,Kolkata Knight Riders | Royal Challengers Bengaluru
+145,CL White,Batter,2008,2013,Deccan Chargers | Royal Challengers Bengaluru | Sunrisers Hyderabad
+146,CM Gautam,Batter,2013,2015,Delhi Capitals | Mumbai Indians
+147,CR Brathwaite,All-Rounder,2016,2019,Delhi Capitals | Kolkata Knight Riders | Sunrisers Hyderabad
+148,CR Woakes,All-Rounder,2017,2021,Delhi Capitals | Kolkata Knight Riders | Royal Challengers Bengaluru
+149,CRD Fernando,Bowler,2008,2010,Mumbai Indians
+150,CV Varun,All-Rounder,2019,2024,Kolkata Knight Riders | Punjab Kings
+151,D Brevis,Batter,2022,2024,Mumbai Indians
+152,D Ferreira,Batter,2023,2024,Rajasthan Royals
+153,D Jansen,Fielder/Sub,2023,2023,Mumbai Indians
+154,D Kalyankrishna,Bowler,2008,2008,Deccan Chargers
+155,D Padikkal,Batter,2020,2024,Lucknow Super Giants | Rajasthan Royals | Royal Challengers Bengaluru
+156,D Pretorius,Bowler,2022,2023,Chennai Super Kings
+157,D Salunkhe,Bowler,2008,2008,Rajasthan Royals
+158,D Wiese,All-Rounder,2015,2023,Kolkata Knight Riders | Royal Challengers Bengaluru
+159,D du Preez,Batter,2009,2009,Royal Challengers Bengaluru
+160,DA Miller,Batter,2012,2024,Gujarat Titans | Punjab Kings | Rajasthan Royals
+161,DA Warner,Batter,2009,2024,Delhi Capitals | Sunrisers Hyderabad
+162,DAJ Bracewell,Batter,2012,2012,Delhi Capitals
+163,DB Das,Batter,2008,2013,Kolkata Knight Riders
+164,DB Ravi Teja,Batter,2008,2013,Deccan Chargers | Sunrisers Hyderabad
+165,DE Bollinger,Bowler,2010,2012,Chennai Super Kings
+166,DG Nalkande,Bowler,2022,2024,Gujarat Titans
+167,DH Yagnik,Batter,2011,2014,Rajasthan Royals
+168,DJ Bravo,All-Rounder,2008,2022,Chennai Super Kings | Gujarat Lions | Mumbai Indians
+169,DJ Harris,Batter,2012,2012,Deccan Chargers
+170,DJ Hooda,All-Rounder,2015,2024,Lucknow Super Giants | Punjab Kings | Rajasthan Royals | Sunrisers Hyderabad
+171,DJ Hussey,All-Rounder,2008,2014,Chennai Super Kings | Kolkata Knight Riders | Punjab Kings
+172,DJ Jacobs,Batter,2011,2012,Mumbai Indians
+173,DJ Malan,Batter,2021,2021,Punjab Kings
+174,DJ Mitchell,Batter,2022,2024,Chennai Super Kings | Rajasthan Royals
+175,DJ Muthuswami,Bowler,2015,2015,Delhi Capitals
+176,DJ Thornely,Batter,2008,2008,Mumbai Indians
+177,DJ Willey,Bowler,2018,2023,Chennai Super Kings | Royal Challengers Bengaluru
+178,DJG Sammy,All-Rounder,2013,2015,Royal Challengers Bengaluru | Sunrisers Hyderabad
+179,DJM Short,Batter,2018,2018,Rajasthan Royals
+180,DL Chahar,All-Rounder,2016,2024,Chennai Super Kings | Rising Pune Supergiant
+181,DL Vettori,All-Rounder,2008,2012,Delhi Capitals | Royal Challengers Bengaluru
+182,DM Bravo,Batter,2017,2017,Kolkata Knight Riders
+183,DNT Zoysa,Bowler,2008,2008,Deccan Chargers
+184,DP Conway,Batter,2022,2023,Chennai Super Kings
+185,DP Nannes,Bowler,2009,2013,Chennai Super Kings | Delhi Capitals | Royal Challengers Bengaluru
+186,DP Vijaykumar,Bowler,2008,2008,Deccan Chargers
+187,DPMD Jayawardene,Batter,2008,2013,Delhi Capitals | Kochi Tuskers Kerala | Punjab Kings
+188,DR Martyn,Batter,2010,2010,Rajasthan Royals
+189,DR Sams,All-Rounder,2020,2023,Delhi Capitals | Lucknow Super Giants | Mumbai Indians | Royal Challengers Bengaluru
+190,DR Shorey,Batter,2018,2019,Chennai Super Kings
+191,DR Smith,All-Rounder,2008,2017,Chennai Super Kings | Deccan Chargers | Gujarat Lions | Mumbai Indians
+192,DS Kulkarni,All-Rounder,2008,2021,Gujarat Lions | Mumbai Indians | Rajasthan Royals
+193,DS Lehmann,Batter,2008,2008,Rajasthan Royals
+194,DT Christian,All-Rounder,2011,2021,Deccan Chargers | Delhi Capitals | Rising Pune Supergiant | Royal Challengers Bengaluru
+195,DT Patil,Batter,2008,2008,Royal Challengers Bengaluru
+196,DW Steyn,All-Rounder,2008,2020,Deccan Chargers | Gujarat Lions | Royal Challengers Bengaluru | Sunrisers Hyderabad
+197,Dhruv Jurel,Batter,2023,2024,Rajasthan Royals
+198,E Lewis,Batter,2018,2022,Lucknow Super Giants | Mumbai Indians | Rajasthan Royals
+199,EJG Morgan,Batter,2010,2021,Kolkata Knight Riders | Punjab Kings | Royal Challengers Bengaluru | Sunrisers Hyderabad
+200,ER Dwivedi,Batter,2016,2016,Gujarat Lions
+201,F Behardien,Batter,2016,2016,Punjab Kings
+202,F du Plessis,Batter,2011,2024,Chennai Super Kings | Rising Pune Supergiant | Royal Challengers Bengaluru
+203,FA Allen,Bowler,2021,2022,Mumbai Indians | Punjab Kings
+204,FH Edwards,Bowler,2009,2009,Deccan Chargers
+205,FY Fazal,Batter,2010,2011,Rajasthan Royals
+206,Fazalhaq Farooqi,Bowler,2022,2023,Sunrisers Hyderabad
+207,G Coetzee,Bowler,2024,2024,Mumbai Indians
+208,G Gambhir,Batter,2008,2018,Delhi Capitals | Kolkata Knight Riders
+209,GB Hogg,Bowler,2012,2016,Kolkata Knight Riders | Rajasthan Royals
+210,GC Smith,Batter,2008,2011,Pune Warriors | Rajasthan Royals
+211,GC Viljoen,Bowler,2019,2019,Punjab Kings
+212,GD McGrath,Bowler,2008,2008,Delhi Capitals
+213,GD Phillips,Batter,2021,2023,Rajasthan Royals | Sunrisers Hyderabad
+214,GH Vihari,Batter,2013,2019,Delhi Capitals | Sunrisers Hyderabad
+215,GHS Garton,Bowler,2021,2021,Royal Challengers Bengaluru
+216,GJ Bailey,Batter,2009,2016,Chennai Super Kings | Punjab Kings | Rising Pune Supergiant
+217,GJ Maxwell,All-Rounder,2012,2024,Delhi Capitals | Mumbai Indians | Punjab Kings | Royal Challengers Bengaluru
+218,GR Napier,Batter,2009,2009,Mumbai Indians
+219,GS Sandhu,Fielder/Sub,2015,2015,Delhi Capitals
+220,Gagandeep Singh,Bowler,2008,2008,Punjab Kings
+221,Gulbadin Naib,Batter,2024,2024,Delhi Capitals
+222,Gurkeerat Singh,Batter,2012,2020,Punjab Kings | Royal Challengers Bengaluru
+223,Gurnoor Brar,Fielder/Sub,2023,2023,Punjab Kings
+224,H Das,Batter,2008,2008,Deccan Chargers
+225,H Klaasen,Batter,2018,2024,Rajasthan Royals | Royal Challengers Bengaluru | Sunrisers Hyderabad
+226,H Sharma,Fielder/Sub,2023,2024,Royal Challengers Bengaluru
+227,HC Brook,Batter,2023,2023,Sunrisers Hyderabad
+228,HE van der Dussen,Batter,2022,2022,Rajasthan Royals
+229,HF Gurney,Bowler,2019,2019,Kolkata Knight Riders
+230,HH Gibbs,Batter,2008,2012,Deccan Chargers | Mumbai Indians
+231,HH Pandya,All-Rounder,2015,2024,Gujarat Titans | Mumbai Indians
+232,HM Amla,Batter,2016,2017,Punjab Kings
+233,HR Shokeen,Bowler,2022,2023,Mumbai Indians
+234,HV Patel,All-Rounder,2012,2024,Delhi Capitals | Punjab Kings | Royal Challengers Bengaluru
+235,Harbhajan Singh,All-Rounder,2008,2021,Chennai Super Kings | Kolkata Knight Riders | Mumbai Indians
+236,Harmeet Singh,Bowler,2009,2013,Deccan Chargers | Punjab Kings | Rajasthan Royals
+237,Harpreet Brar,All-Rounder,2019,2024,Punjab Kings
+238,Harpreet Singh,Batter,2011,2024,Pune Warriors | Punjab Kings
+239,Harshit Rana,Bowler,2022,2024,Kolkata Knight Riders
+240,I Malhotra,Batter,2011,2011,Deccan Chargers
+241,I Sharma,All-Rounder,2008,2024,Deccan Chargers | Delhi Capitals | Kolkata Knight Riders | Punjab Kings | Rising Pune Supergiant | Sunrisers Hyderabad
+242,I Udana,Bowler,2020,2020,Royal Challengers Bengaluru
+243,IC Pandey,Bowler,2013,2015,Chennai Super Kings | Pune Warriors
+244,IC Porel,Fielder/Sub,2021,2021,Punjab Kings
+245,IK Pathan,All-Rounder,2008,2017,Delhi Capitals | Gujarat Lions | Punjab Kings | Rising Pune Supergiant | Sunrisers Hyderabad
+246,IR Jaggi,Batter,2011,2017,Deccan Chargers | Kolkata Knight Riders
+247,IS Sodhi,Bowler,2018,2019,Rajasthan Royals
+248,Imran Tahir,Bowler,2014,2021,Chennai Super Kings | Delhi Capitals | Rising Pune Supergiant
+249,Iqbal Abdulla,All-Rounder,2008,2017,Kolkata Knight Riders | Rajasthan Royals | Royal Challengers Bengaluru
+250,Ishan Kishan,Batter,2016,2024,Gujarat Lions | Mumbai Indians
+251,J Arunkumar,Batter,2008,2008,Royal Challengers Bengaluru
+252,J Botha,All-Rounder,2009,2015,Delhi Capitals | Kolkata Knight Riders | Rajasthan Royals
+253,J Fraser-McGurk,Batter,2024,2024,Delhi Capitals
+254,J Little,Bowler,2023,2024,Gujarat Titans
+255,J Suchith,Bowler,2015,2022,Delhi Capitals | Mumbai Indians | Punjab Kings | Sunrisers Hyderabad
+256,J Syed Mohammad,Bowler,2011,2013,Royal Challengers Bengaluru
+257,J Theron,Bowler,2010,2015,Deccan Chargers | Punjab Kings | Rajasthan Royals
+258,J Yadav,Bowler,2015,2023,Delhi Capitals | Gujarat Titans | Mumbai Indians
+259,JA Morkel,All-Rounder,2008,2016,Chennai Super Kings | Delhi Capitals | Rising Pune Supergiant | Royal Challengers Bengaluru
+260,JA Richardson,Bowler,2021,2024,Delhi Capitals | Punjab Kings
+261,JC Archer,All-Rounder,2018,2023,Mumbai Indians | Rajasthan Royals
+262,JC Buttler,Batter,2016,2024,Mumbai Indians | Rajasthan Royals
+263,JD Ryder,All-Rounder,2009,2012,Pune Warriors | Royal Challengers Bengaluru
+264,JD Unadkat,All-Rounder,2010,2024,Delhi Capitals | Kolkata Knight Riders | Lucknow Super Giants | Mumbai Indians | Rajasthan Royals | Rising Pune Supergiant | Royal Challengers Bengaluru | Sunrisers Hyderabad
+265,JDP Oram,All-Rounder,2008,2013,Chennai Super Kings | Mumbai Indians | Rajasthan Royals
+266,JDS Neesham,All-Rounder,2014,2022,Delhi Capitals | Mumbai Indians | Punjab Kings | Rajasthan Royals
+267,JE Root,Batter,2023,2023,Rajasthan Royals
+268,JE Taylor,Bowler,2011,2011,Pune Warriors
+269,JEC Franklin,All-Rounder,2011,2012,Mumbai Indians
+270,JH Kallis,All-Rounder,2008,2014,Kolkata Knight Riders | Royal Challengers Bengaluru
+271,JJ Bumrah,All-Rounder,2013,2024,Mumbai Indians
+272,JJ Roy,Batter,2017,2023,Delhi Capitals | Gujarat Lions | Kolkata Knight Riders | Sunrisers Hyderabad
+273,JJ van der Wath,Batter,2011,2011,Royal Challengers Bengaluru
+274,JL Denly,Batter,2019,2019,Kolkata Knight Riders
+275,JL Pattinson,Bowler,2020,2020,Mumbai Indians
+276,JM Bairstow,Batter,2019,2024,Punjab Kings | Sunrisers Hyderabad
+277,JM Kemp,Bowler,2010,2010,Chennai Super Kings
+278,JM Sharma,Batter,2022,2024,Punjab Kings
+279,JO Holder,All-Rounder,2013,2023,Chennai Super Kings | Kolkata Knight Riders | Lucknow Super Giants | Rajasthan Royals | Sunrisers Hyderabad
+280,JP Behrendorff,Bowler,2019,2023,Mumbai Indians
+281,JP Duminy,All-Rounder,2009,2018,Deccan Chargers | Delhi Capitals | Mumbai Indians
+282,JP Faulkner,All-Rounder,2011,2017,Gujarat Lions | Pune Warriors | Punjab Kings | Rajasthan Royals
+283,JPR Scantlebury-Searles,Bowler,2018,2018,Kolkata Knight Riders
+284,JR Hazlewood,Bowler,2020,2023,Chennai Super Kings | Royal Challengers Bengaluru
+285,JR Hopes,All-Rounder,2008,2011,Delhi Capitals | Punjab Kings
+286,JR Philippe,Batter,2020,2020,Royal Challengers Bengaluru
+287,JW Hastings,Bowler,2014,2016,Chennai Super Kings | Kolkata Knight Riders
+288,Jalaj S Saxena,Fielder/Sub,2021,2021,Punjab Kings
+289,Jaskaran Singh,Bowler,2009,2010,Deccan Chargers
+290,Joginder Sharma,Bowler,2008,2011,Chennai Super Kings
+291,K Goel,Batter,2008,2010,Punjab Kings
+292,K Gowtham,All-Rounder,2018,2024,Chennai Super Kings | Lucknow Super Giants | Punjab Kings | Rajasthan Royals
+293,K Kartikeya,Bowler,2022,2023,Mumbai Indians
+294,K Khejroliya,Bowler,2018,2023,Kolkata Knight Riders | Royal Challengers Bengaluru
+295,K Rabada,All-Rounder,2017,2024,Delhi Capitals | Punjab Kings
+296,K Santokie,Fielder/Sub,2014,2014,Mumbai Indians
+297,K Upadhyay,Bowler,2012,2013,Pune Warriors
+298,K Yadav,Bowler,2021,2023,Rajasthan Royals
+299,KA Jamieson,Bowler,2021,2021,Royal Challengers Bengaluru
+300,KA Maharaj,Batter,2024,2024,Rajasthan Royals
+301,KA Pollard,All-Rounder,2010,2022,Mumbai Indians
+302,KAJ Roach,Batter,2010,2010,Deccan Chargers
+303,KB Arun Karthik,Batter,2010,2013,Chennai Super Kings | Royal Challengers Bengaluru
+304,KC Cariappa,Bowler,2015,2019,Kolkata Knight Riders | Punjab Kings
+305,KC Sangakkara,Batter,2008,2013,Deccan Chargers | Punjab Kings | Sunrisers Hyderabad
+306,KD Karthik,Batter,2008,2024,Delhi Capitals | Gujarat Lions | Kolkata Knight Riders | Mumbai Indians | Punjab Kings | Royal Challengers Bengaluru
+307,KH Devdhar,Fielder/Sub,2011,2011,Deccan Chargers
+308,KH Pandya,All-Rounder,2016,2024,Lucknow Super Giants | Mumbai Indians
+309,KJ Abbott,Bowler,2016,2016,Punjab Kings
+310,KK Ahmed,Bowler,2018,2024,Delhi Capitals | Sunrisers Hyderabad
+311,KK Cooper,All-Rounder,2012,2014,Rajasthan Royals
+312,KK Nair,Batter,2013,2022,Delhi Capitals | Kolkata Knight Riders | Punjab Kings | Rajasthan Royals | Royal Challengers Bengaluru
+313,KL Nagarkoti,Bowler,2020,2022,Delhi Capitals | Kolkata Knight Riders
+314,KL Rahul,Batter,2013,2024,Lucknow Super Giants | Punjab Kings | Royal Challengers Bengaluru | Sunrisers Hyderabad
+315,KM Asif,Bowler,2018,2023,Chennai Super Kings | Rajasthan Royals
+316,KM Jadhav,Batter,2010,2023,Chennai Super Kings | Delhi Capitals | Kochi Tuskers Kerala | Royal Challengers Bengaluru | Sunrisers Hyderabad
+317,KMA Paul,Bowler,2019,2020,Delhi Capitals
+318,KMDN Kulasekara,Bowler,2011,2012,Chennai Super Kings
+319,KP Appanna,Bowler,2009,2012,Royal Challengers Bengaluru
+320,KP Pietersen,All-Rounder,2009,2016,Delhi Capitals | Rising Pune Supergiant | Royal Challengers Bengaluru
+321,KR Mayers,Batter,2023,2023,Lucknow Super Giants
+322,KR Sen,Bowler,2022,2024,Rajasthan Royals
+323,KS Bharat,Batter,2021,2023,Delhi Capitals | Gujarat Titans | Royal Challengers Bengaluru
+324,KS Sharma,Batter,2022,2023,Lucknow Super Giants
+325,KS Williamson,Batter,2015,2024,Gujarat Titans | Sunrisers Hyderabad
+326,KT Maphaka,Fielder/Sub,2024,2024,Mumbai Indians
+327,KV Sharma,All-Rounder,2009,2024,Chennai Super Kings | Mumbai Indians | Royal Challengers Bengaluru | Sunrisers Hyderabad
+328,KW Richardson,Bowler,2013,2021,Pune Warriors | Rajasthan Royals | Royal Challengers Bengaluru
+329,Kamran Akmal,Batter,2008,2008,Rajasthan Royals
+330,Kamran Khan,Bowler,2009,2011,Pune Warriors | Rajasthan Royals
+331,Karanveer Singh,Bowler,2014,2015,Punjab Kings
+332,Kartik Tyagi,Bowler,2020,2024,Gujarat Titans | Rajasthan Royals | Sunrisers Hyderabad
+333,Kuldeep Yadav,All-Rounder,2016,2024,Delhi Capitals | Kolkata Knight Riders
+334,Kumar Kushagra,Batter,2024,2024,Delhi Capitals
+335,L Ablish,Bowler,2010,2011,Punjab Kings
+336,L Balaji,All-Rounder,2008,2014,Chennai Super Kings | Kolkata Knight Riders | Punjab Kings
+337,L Ngidi,Bowler,2018,2021,Chennai Super Kings
+338,L Ronchi,Batter,2008,2009,Mumbai Indians
+339,L Wood,Batter,2024,2024,Mumbai Indians
+340,LA Carseldine,Batter,2009,2009,Rajasthan Royals
+341,LA Pomersbach,Batter,2008,2013,Punjab Kings | Royal Challengers Bengaluru
+342,LB Williams,Batter,2024,2024,Delhi Capitals
+343,LE Plunkett,Bowler,2018,2018,Delhi Capitals
+344,LH Ferguson,Bowler,2017,2024,Gujarat Titans | Kolkata Knight Riders | Rising Pune Supergiant | Royal Challengers Bengaluru
+345,LI Meriwala,Fielder/Sub,2021,2021,Delhi Capitals
+346,LJ Wright,Bowler,2012,2013,Pune Warriors
+347,LMP Simmons,Batter,2014,2017,Mumbai Indians
+348,LPC Silva,Batter,2008,2008,Deccan Chargers
+349,LR Shukla,All-Rounder,2008,2014,Delhi Capitals | Kolkata Knight Riders
+350,LRPL Taylor,Batter,2008,2014,Delhi Capitals | Pune Warriors | Rajasthan Royals | Royal Challengers Bengaluru
+351,LS Livingstone,All-Rounder,2019,2024,Punjab Kings | Rajasthan Royals
+352,Lalit Yadav,All-Rounder,2020,2024,Delhi Capitals
+353,Liton Das,Batter,2023,2023,Kolkata Knight Riders
+354,M Ashwin,All-Rounder,2016,2023,Mumbai Indians | Punjab Kings | Rajasthan Royals | Rising Pune Supergiant | Royal Challengers Bengaluru
+355,M Jansen,All-Rounder,2021,2024,Mumbai Indians | Sunrisers Hyderabad
+356,M Kaif,Batter,2008,2012,Punjab Kings | Rajasthan Royals | Royal Challengers Bengaluru
+357,M Kartik,All-Rounder,2008,2014,Kolkata Knight Riders | Pune Warriors | Punjab Kings | Royal Challengers Bengaluru
+358,M Klinger,Batter,2011,2011,Kochi Tuskers Kerala
+359,M Manhas,Batter,2008,2014,Chennai Super Kings | Delhi Capitals | Pune Warriors
+360,M Markande,All-Rounder,2018,2024,Mumbai Indians | Rajasthan Royals | Sunrisers Hyderabad
+361,M Morkel,All-Rounder,2009,2016,Delhi Capitals | Kolkata Knight Riders | Rajasthan Royals
+362,M Muralitharan,Bowler,2008,2014,Chennai Super Kings | Kochi Tuskers Kerala | Royal Challengers Bengaluru
+363,M Ntini,Bowler,2008,2008,Chennai Super Kings
+364,M Pathirana,Bowler,2022,2024,Chennai Super Kings
+365,M Prasidh Krishna,Bowler,2018,2022,Kolkata Knight Riders | Rajasthan Royals
+366,M Rawat,Batter,2008,2013,Pune Warriors | Rajasthan Royals
+367,M Shahrukh Khan,Batter,2021,2024,Gujarat Titans | Punjab Kings
+368,M Siddharth,Bowler,2024,2024,Lucknow Super Giants
+369,M Theekshana,Bowler,2022,2024,Chennai Super Kings
+370,M Vijay,Batter,2009,2020,Chennai Super Kings | Delhi Capitals | Punjab Kings
+371,M Vohra,Batter,2013,2023,Lucknow Super Giants | Punjab Kings | Rajasthan Royals | Royal Challengers Bengaluru
+372,M de Lange,Bowler,2012,2015,Kolkata Knight Riders | Mumbai Indians
+373,MA Agarwal,Batter,2011,2024,Delhi Capitals | Punjab Kings | Rising Pune Supergiant | Royal Challengers Bengaluru | Sunrisers Hyderabad
+374,MA Khote,Batter,2008,2008,Mumbai Indians
+375,MA Starc,All-Rounder,2014,2024,Kolkata Knight Riders | Royal Challengers Bengaluru
+376,MA Wood,Bowler,2018,2023,Chennai Super Kings | Lucknow Super Giants
+377,MB Parmar,Fielder/Sub,2010,2010,Kolkata Knight Riders
+378,MC Henriques,All-Rounder,2009,2021,Delhi Capitals | Kolkata Knight Riders | Punjab Kings | Royal Challengers Bengaluru | Sunrisers Hyderabad
+379,MC Juneja,Batter,2013,2013,Delhi Capitals
+380,MD Mishra,Batter,2010,2012,Deccan Chargers | Pune Warriors
+381,MD Shanaka,Batter,2023,2023,Gujarat Titans
+382,MDKJ Perera,Batter,2013,2013,Rajasthan Royals
+383,MEK Hussey,Batter,2008,2015,Chennai Super Kings | Mumbai Indians
+384,MF Maharoof,All-Rounder,2008,2010,Delhi Capitals
+385,MG Bracewell,Bowler,2023,2023,Royal Challengers Bengaluru
+386,MG Johnson,All-Rounder,2013,2018,Kolkata Knight Riders | Mumbai Indians | Punjab Kings
+387,MG Neser,Fielder/Sub,2013,2013,Punjab Kings
+388,MJ Clarke,Batter,2012,2012,Pune Warriors
+389,MJ Guptill,Batter,2016,2019,Mumbai Indians | Punjab Kings | Sunrisers Hyderabad
+390,MJ Henry,Bowler,2017,2024,Lucknow Super Giants | Punjab Kings
+391,MJ Lumb,Batter,2010,2011,Deccan Chargers | Rajasthan Royals
+392,MJ McClenaghan,All-Rounder,2015,2019,Mumbai Indians
+393,MJ Santner,All-Rounder,2019,2024,Chennai Super Kings
+394,MJ Suthar,Batter,2024,2024,Gujarat Titans
+395,MK Lomror,All-Rounder,2018,2024,Rajasthan Royals | Royal Challengers Bengaluru
+396,MK Pandey,Batter,2008,2024,Delhi Capitals | Kolkata Knight Riders | Lucknow Super Giants | Mumbai Indians | Pune Warriors | Royal Challengers Bengaluru | Sunrisers Hyderabad
+397,MK Tiwary,Batter,2008,2018,Delhi Capitals | Kolkata Knight Riders | Punjab Kings | Rising Pune Supergiant
+398,ML Hayden,Batter,2008,2010,Chennai Super Kings
+399,MM Ali,All-Rounder,2018,2024,Chennai Super Kings | Royal Challengers Bengaluru
+400,MM Patel,All-Rounder,2008,2017,Gujarat Lions | Mumbai Indians | Rajasthan Royals
+401,MM Sharma,All-Rounder,2013,2024,Chennai Super Kings | Delhi Capitals | Gujarat Titans | Punjab Kings
+402,MN Samuels,All-Rounder,2012,2017,Delhi Capitals | Pune Warriors
+403,MN van Wyk,Batter,2009,2009,Kolkata Knight Riders
+404,MP Stoinis,All-Rounder,2016,2024,Delhi Capitals | Lucknow Super Giants | Punjab Kings | Royal Challengers Bengaluru
+405,MP Yadav,Bowler,2024,2024,Lucknow Super Giants
+406,MR Marsh,All-Rounder,2010,2024,Deccan Chargers | Delhi Capitals | Pune Warriors | Rising Pune Supergiant | Sunrisers Hyderabad
+407,MS Bisla,Batter,2010,2015,Kolkata Knight Riders | Punjab Kings | Royal Challengers Bengaluru
+408,MS Dhoni,Batter,2008,2024,Chennai Super Kings | Rising Pune Supergiant
+409,MS Gony,All-Rounder,2008,2017,Chennai Super Kings | Deccan Chargers | Gujarat Lions | Punjab Kings
+410,MS Wade,Batter,2011,2024,Delhi Capitals | Gujarat Titans
+411,MV Boucher,Batter,2008,2011,Kolkata Knight Riders | Royal Challengers Bengaluru
+412,MW Short,Batter,2023,2023,Punjab Kings
+413,Mandeep Singh,Batter,2010,2023,Delhi Capitals | Kolkata Knight Riders | Punjab Kings | Royal Challengers Bengaluru
+414,Mashrafe Mortaza,Batter,2009,2009,Kolkata Knight Riders
+415,Mayank Dagar,Bowler,2023,2024,Royal Challengers Bengaluru | Sunrisers Hyderabad
+416,Milind Kumar,Fielder/Sub,2019,2019,Royal Challengers Bengaluru
+417,Misbah-ul-Haq,Batter,2008,2008,Royal Challengers Bengaluru
+418,Mohammad Ashraful,Batter,2009,2009,Mumbai Indians
+419,Mohammad Asif,Bowler,2008,2008,Delhi Capitals
+420,Mohammad Hafeez,Batter,2008,2008,Kolkata Knight Riders
+421,Mohammad Nabi,All-Rounder,2017,2024,Mumbai Indians | Sunrisers Hyderabad
+422,Mohammed Shami,All-Rounder,2013,2023,Delhi Capitals | Gujarat Titans | Kolkata Knight Riders | Punjab Kings
+423,Mohammed Siraj,All-Rounder,2017,2024,Royal Challengers Bengaluru | Sunrisers Hyderabad
+424,Mohit Rathee,Batter,2023,2023,Punjab Kings
+425,Mohsin Khan,Bowler,2022,2024,Lucknow Super Giants
+426,Monu Kumar,Fielder/Sub,2020,2020,Chennai Super Kings
+427,Mujeeb Ur Rahman,Bowler,2018,2021,Punjab Kings | Sunrisers Hyderabad
+428,Mukesh Choudhary,Bowler,2022,2024,Chennai Super Kings
+429,Mukesh Kumar,Bowler,2023,2024,Delhi Capitals
+430,Mustafizur Rahman,Bowler,2016,2024,Chennai Super Kings | Delhi Capitals | Mumbai Indians | Rajasthan Royals | Sunrisers Hyderabad
+431,N Burger,Bowler,2024,2024,Rajasthan Royals
+432,N Jagadeesan,Batter,2020,2023,Chennai Super Kings | Kolkata Knight Riders
+433,N Pooran,Batter,2019,2024,Lucknow Super Giants | Punjab Kings | Sunrisers Hyderabad
+434,N Rana,All-Rounder,2016,2024,Kolkata Knight Riders | Mumbai Indians
+435,N Saini,Batter,2012,2012,Punjab Kings
+436,N Thushara,Bowler,2024,2024,Mumbai Indians
+437,N Wadhera,Batter,2023,2024,Mumbai Indians
+438,NA Saini,Fielder/Sub,2023,2023,Rajasthan Royals
+439,NB Singh,Fielder/Sub,2017,2017,Gujarat Lions
+440,ND Doshi,Bowler,2010,2011,Rajasthan Royals | Royal Challengers Bengaluru
+441,NJ Maddinson,Batter,2014,2015,Royal Challengers Bengaluru
+442,NJ Rimmington,Batter,2011,2011,Punjab Kings
+443,NK Patel,Batter,2008,2009,Rajasthan Royals
+444,NL McCullum,Batter,2011,2011,Pune Warriors
+445,NLTC Perera,All-Rounder,2010,2016,Chennai Super Kings | Kochi Tuskers Kerala | Mumbai Indians | Punjab Kings | Rising Pune Supergiant | Sunrisers Hyderabad
+446,NM Coulter-Nile,All-Rounder,2013,2022,Delhi Capitals | Kolkata Knight Riders | Mumbai Indians | Rajasthan Royals
+447,NS Naik,Batter,2016,2020,Kolkata Knight Riders | Punjab Kings
+448,NT Ellis,Bowler,2021,2024,Punjab Kings
+449,NV Ojha,Batter,2009,2018,Delhi Capitals | Rajasthan Royals | Sunrisers Hyderabad
+450,Naman Dhir,Batter,2024,2024,Mumbai Indians
+451,Navdeep Saini,Bowler,2019,2023,Rajasthan Royals | Royal Challengers Bengaluru
+452,Naveen-ul-Haq,Bowler,2023,2024,Lucknow Super Giants
+453,Nithish Kumar Reddy,Batter,2023,2024,Sunrisers Hyderabad
+454,Noor Ahmad,Bowler,2023,2024,Gujarat Titans
+455,O Thomas,Bowler,2019,2019,Rajasthan Royals
+456,OA Shah,Batter,2010,2013,Kochi Tuskers Kerala | Kolkata Knight Riders | Rajasthan Royals
+457,OC McCoy,Bowler,2022,2023,Rajasthan Royals
+458,OF Smith,Batter,2022,2022,Punjab Kings
+459,P Amarnath,Bowler,2008,2008,Chennai Super Kings
+460,P Awana,Bowler,2012,2014,Punjab Kings
+461,P Chopra,Batter,2018,2019,Rajasthan Royals
+462,P Dogra,Batter,2010,2013,Kolkata Knight Riders | Punjab Kings | Rajasthan Royals
+463,P Dubey,Bowler,2020,2023,Delhi Capitals
+464,P Kumar,All-Rounder,2008,2017,Gujarat Lions | Mumbai Indians | Punjab Kings | Royal Challengers Bengaluru | Sunrisers Hyderabad
+465,P Negi,All-Rounder,2012,2020,Chennai Super Kings | Delhi Capitals | Royal Challengers Bengaluru
+466,P Parameswaran,Bowler,2011,2012,Kochi Tuskers Kerala | Royal Challengers Bengaluru
+467,P Prasanth,Fielder/Sub,2011,2011,Kochi Tuskers Kerala
+468,P Ray Barman,Batter,2019,2019,Royal Challengers Bengaluru
+469,P Sahu,Bowler,2016,2016,Punjab Kings
+470,P Simran Singh,Batter,2019,2024,Punjab Kings
+471,P Suyal,Bowler,2013,2015,Mumbai Indians
+472,PA Patel,Batter,2008,2019,Chennai Super Kings | Deccan Chargers | Kochi Tuskers Kerala | Mumbai Indians | Royal Challengers Bengaluru | Sunrisers Hyderabad
+473,PA Reddy,Batter,2012,2013,Deccan Chargers | Sunrisers Hyderabad
+474,PBB Rajapaksa,Batter,2022,2023,Punjab Kings
+475,PC Valthaty,All-Rounder,2009,2013,Punjab Kings | Rajasthan Royals
+476,PD Collingwood,Batter,2010,2010,Delhi Capitals
+477,PD Salt,Batter,2023,2024,Delhi Capitals | Kolkata Knight Riders
+478,PH Solanki,Fielder/Sub,2022,2022,Chennai Super Kings
+479,PJ Cummins,All-Rounder,2014,2024,Delhi Capitals | Kolkata Knight Riders | Sunrisers Hyderabad
+480,PJ Sangwan,All-Rounder,2008,2022,Delhi Capitals | Gujarat Lions | Gujarat Titans | Kolkata Knight Riders | Mumbai Indians
+481,PK Garg,Batter,2020,2023,Delhi Capitals | Sunrisers Hyderabad
+482,PM Sarvesh Kumar,Batter,2008,2008,Deccan Chargers
+483,PN Mankad,Batter,2022,2023,Lucknow Super Giants | Punjab Kings
+484,PP Chawla,All-Rounder,2008,2024,Chennai Super Kings | Kolkata Knight Riders | Mumbai Indians | Punjab Kings
+485,PP Ojha,All-Rounder,2008,2015,Deccan Chargers | Mumbai Indians
+486,PP Shaw,Batter,2018,2024,Delhi Capitals
+487,PR Shah,Batter,2008,2011,Mumbai Indians | Rajasthan Royals
+488,PSP Handscomb,Batter,2016,2016,Rising Pune Supergiant
+489,PV Tambe,Bowler,2013,2016,Gujarat Lions | Rajasthan Royals
+490,PVD Chameera,Bowler,2022,2024,Kolkata Knight Riders | Lucknow Super Giants
+491,PWH de Silva,All-Rounder,2021,2023,Royal Challengers Bengaluru
+492,Pankaj Singh,Bowler,2008,2012,Rajasthan Royals | Royal Challengers Bengaluru
+493,Parvez Rasool,Bowler,2013,2016,Pune Warriors | Royal Challengers Bengaluru | Sunrisers Hyderabad
+494,Q de Kock,Batter,2013,2024,Delhi Capitals | Lucknow Super Giants | Mumbai Indians | Royal Challengers Bengaluru | Sunrisers Hyderabad
+495,R Ashwin,All-Rounder,2009,2024,Chennai Super Kings | Delhi Capitals | Punjab Kings | Rajasthan Royals | Rising Pune Supergiant
+496,R Bhatia,All-Rounder,2008,2017,Delhi Capitals | Kolkata Knight Riders | Rajasthan Royals | Rising Pune Supergiant
+497,R Bishnoi,Batter,2009,2009,Royal Challengers Bengaluru
+498,R Dhawan,All-Rounder,2013,2024,Kolkata Knight Riders | Mumbai Indians | Punjab Kings
+499,R Dravid,Batter,2008,2013,Rajasthan Royals | Royal Challengers Bengaluru
+500,R Goyal,Fielder/Sub,2023,2023,Mumbai Indians
+501,R McLaren,All-Rounder,2010,2013,Kolkata Knight Riders | Mumbai Indians | Punjab Kings
+502,R Ninan,Batter,2011,2011,Royal Challengers Bengaluru
+503,R Parag,All-Rounder,2019,2024,Rajasthan Royals
+504,R Powell,Batter,2017,2024,Delhi Capitals | Kolkata Knight Riders | Rajasthan Royals
+505,R Rampaul,Bowler,2013,2014,Royal Challengers Bengaluru
+506,R Ravindra,Batter,2024,2024,Chennai Super Kings
+507,R Sai Kishore,Bowler,2022,2024,Gujarat Titans
+508,R Sanjay Yadav,Batter,2022,2022,Mumbai Indians
+509,R Sathish,All-Rounder,2010,2016,Kolkata Knight Riders | Mumbai Indians | Punjab Kings
+510,R Sharma,All-Rounder,2010,2014,Deccan Chargers | Delhi Capitals | Pune Warriors
+511,R Shepherd,Batter,2022,2024,Lucknow Super Giants | Mumbai Indians | Sunrisers Hyderabad
+512,R Shukla,Bowler,2012,2014,Delhi Capitals | Mumbai Indians | Rajasthan Royals
+513,R Tewatia,All-Rounder,2014,2024,Delhi Capitals | Gujarat Titans | Punjab Kings | Rajasthan Royals
+514,R Vinay Kumar,All-Rounder,2008,2018,Kochi Tuskers Kerala | Kolkata Knight Riders | Mumbai Indians | Royal Challengers Bengaluru
+515,RA Bawa,Batter,2022,2022,Punjab Kings
+516,RA Jadeja,All-Rounder,2008,2024,Chennai Super Kings | Gujarat Lions | Kochi Tuskers Kerala | Rajasthan Royals
+517,RA Shaikh,Fielder/Sub,2009,2009,Mumbai Indians
+518,RA Tripathi,Batter,2017,2024,Kolkata Knight Riders | Rajasthan Royals | Rising Pune Supergiant | Sunrisers Hyderabad
+519,RD Chahar,All-Rounder,2017,2024,Mumbai Indians | Punjab Kings | Rising Pune Supergiant
+520,RD Gaikwad,Batter,2020,2024,Chennai Super Kings
+521,RE Levi,Batter,2012,2012,Mumbai Indians
+522,RE van der Merwe,All-Rounder,2009,2013,Delhi Capitals | Royal Challengers Bengaluru
+523,RG More,Batter,2015,2015,Chennai Super Kings
+524,RG Sharma,All-Rounder,2008,2024,Deccan Chargers | Mumbai Indians
+525,RJ Gleeson,Batter,2024,2024,Chennai Super Kings
+526,RJ Harris,All-Rounder,2009,2013,Deccan Chargers | Punjab Kings
+527,RJ Peterson,Batter,2012,2012,Mumbai Indians
+528,RJ Quiney,Batter,2009,2009,Rajasthan Royals
+529,RJW Topley,Bowler,2023,2024,Royal Challengers Bengaluru
+530,RK Bhui,Batter,2018,2024,Delhi Capitals | Sunrisers Hyderabad
+531,RK Singh,Batter,2018,2024,Kolkata Knight Riders
+532,RM Patidar,Batter,2021,2024,Royal Challengers Bengaluru
+533,RN ten Doeschate,All-Rounder,2011,2015,Kolkata Knight Riders
+534,RP Meredith,Bowler,2021,2023,Mumbai Indians | Punjab Kings
+535,RP Singh,All-Rounder,2008,2016,Deccan Chargers | Kochi Tuskers Kerala | Mumbai Indians | Rising Pune Supergiant | Royal Challengers Bengaluru
+536,RR Bhatkal,Batter,2012,2012,Royal Challengers Bengaluru
+537,RR Bose,Fielder/Sub,2009,2009,Punjab Kings
+538,RR Pant,Batter,2016,2024,Delhi Capitals
+539,RR Powar,Bowler,2008,2012,Kochi Tuskers Kerala | Punjab Kings
+540,RR Raje,Bowler,2008,2009,Mumbai Indians
+541,RR Rossouw,Batter,2014,2024,Delhi Capitals | Punjab Kings | Royal Challengers Bengaluru
+542,RR Sarwan,Batter,2008,2008,Punjab Kings
+543,RS Bopara,All-Rounder,2009,2015,Punjab Kings | Sunrisers Hyderabad
+544,RS Gavaskar,Batter,2010,2010,Kolkata Knight Riders
+545,RS Hangargekar,Fielder/Sub,2023,2023,Chennai Super Kings
+546,RS Sodhi,Batter,2010,2010,Punjab Kings
+547,RT Ponting,Batter,2008,2013,Kolkata Knight Riders | Mumbai Indians
+548,RV Gomez,Batter,2011,2013,Kochi Tuskers Kerala | Pune Warriors
+549,RV Patel,Batter,2021,2023,Delhi Capitals
+550,RV Uthappa,Batter,2008,2022,Chennai Super Kings | Kolkata Knight Riders | Mumbai Indians | Pune Warriors | Rajasthan Royals | Royal Challengers Bengaluru
+551,RW Price,Fielder/Sub,2011,2011,Mumbai Indians
+552,Rahmanullah Gurbaz,Batter,2023,2024,Kolkata Knight Riders
+553,Ramandeep Singh,Batter,2022,2024,Kolkata Knight Riders | Mumbai Indians
+554,Rashid Khan,All-Rounder,2017,2024,Gujarat Titans | Sunrisers Hyderabad
+555,Rasikh Salam,Bowler,2019,2024,Delhi Capitals | Kolkata Knight Riders | Mumbai Indians
+556,Ravi Bishnoi,All-Rounder,2020,2024,Lucknow Super Giants | Punjab Kings
+557,S Anirudha,Batter,2008,2014,Chennai Super Kings | Sunrisers Hyderabad
+558,S Aravind,All-Rounder,2011,2017,Royal Challengers Bengaluru
+559,S Badree,Bowler,2013,2017,Chennai Super Kings | Rajasthan Royals | Royal Challengers Bengaluru
+560,S Badrinath,Batter,2008,2013,Chennai Super Kings
+561,S Chanderpaul,Batter,2008,2008,Royal Challengers Bengaluru
+562,S Dhawan,Batter,2008,2024,Deccan Chargers | Delhi Capitals | Mumbai Indians | Punjab Kings | Sunrisers Hyderabad
+563,S Dube,All-Rounder,2019,2024,Chennai Super Kings | Rajasthan Royals | Royal Challengers Bengaluru
+564,S Gopal,All-Rounder,2014,2024,Mumbai Indians | Rajasthan Royals | Sunrisers Hyderabad
+565,S Joseph,Fielder/Sub,2024,2024,Lucknow Super Giants
+566,S Kaul,Bowler,2013,2022,Delhi Capitals | Royal Challengers Bengaluru | Sunrisers Hyderabad
+567,S Kaushik,Bowler,2016,2017,Gujarat Lions
+568,S Ladda,Bowler,2010,2016,Delhi Capitals | Gujarat Lions | Kolkata Knight Riders
+569,S Lamichhane,Bowler,2018,2019,Delhi Capitals
+570,S Midhun,Fielder/Sub,2019,2019,Rajasthan Royals
+571,S Nadeem,All-Rounder,2011,2021,Delhi Capitals | Sunrisers Hyderabad
+572,S Narwal,Bowler,2010,2013,Kolkata Knight Riders | Rajasthan Royals
+573,S Rana,Batter,2011,2014,Pune Warriors | Royal Challengers Bengaluru
+574,S Randiv,Bowler,2011,2011,Chennai Super Kings
+575,S Sandeep Warrier,Bowler,2019,2024,Gujarat Titans | Kolkata Knight Riders
+576,S Sohal,Batter,2008,2011,Deccan Chargers | Punjab Kings
+577,S Sreesanth,All-Rounder,2008,2013,Kochi Tuskers Kerala | Punjab Kings | Rajasthan Royals
+578,S Sriram,Batter,2010,2011,Delhi Capitals | Royal Challengers Bengaluru
+579,S Tyagi,Bowler,2009,2010,Chennai Super Kings
+580,S Vidyut,Batter,2008,2008,Chennai Super Kings
+581,SA Abbott,Batter,2015,2022,Royal Challengers Bengaluru | Sunrisers Hyderabad
+582,SA Asnodkar,Batter,2008,2011,Rajasthan Royals
+583,SA Yadav,Batter,2012,2024,Kolkata Knight Riders | Mumbai Indians
+584,SB Bangar,Bowler,2008,2009,Deccan Chargers | Kolkata Knight Riders
+585,SB Dubey,Batter,2024,2024,Rajasthan Royals
+586,SB Jakati,Bowler,2009,2017,Chennai Super Kings | Gujarat Lions | Royal Challengers Bengaluru
+587,SB Joshi,Bowler,2008,2008,Royal Challengers Bengaluru
+588,SB Styris,All-Rounder,2008,2011,Chennai Super Kings | Deccan Chargers
+589,SB Wagh,Bowler,2010,2011,Pune Warriors | Rajasthan Royals
+590,SC Ganguly,All-Rounder,2008,2012,Kolkata Knight Riders | Pune Warriors
+591,SC Kuggeleijn,Fielder/Sub,2019,2019,Chennai Super Kings
+592,SD Chitnis,Batter,2008,2012,Mumbai Indians | Punjab Kings | Rajasthan Royals
+593,SD Hope,Batter,2024,2024,Delhi Capitals
+594,SD Lad,Batter,2019,2019,Mumbai Indians
+595,SE Bond,Bowler,2010,2010,Kolkata Knight Riders
+596,SE Marsh,Batter,2008,2017,Punjab Kings
+597,SE Rutherford,Batter,2019,2022,Delhi Capitals | Royal Challengers Bengaluru
+598,SH Johnson,Bowler,2024,2024,Gujarat Titans
+599,SJ Srivastava,Bowler,2010,2011,Punjab Kings
+600,SK Raina,All-Rounder,2008,2021,Chennai Super Kings | Gujarat Lions
+601,SK Rasheed,Fielder/Sub,2023,2023,Chennai Super Kings
+602,SK Trivedi,All-Rounder,2008,2013,Rajasthan Royals
+603,SK Warne,All-Rounder,2008,2011,Rajasthan Royals
+604,SL Malinga,All-Rounder,2009,2019,Mumbai Indians
+605,SM Boland,Fielder/Sub,2016,2016,Rising Pune Supergiant
+606,SM Curran,All-Rounder,2019,2024,Chennai Super Kings | Punjab Kings
+607,SM Harwood,Bowler,2009,2009,Rajasthan Royals
+608,SM Katich,Batter,2008,2009,Punjab Kings
+609,SM Pollock,Bowler,2008,2008,Mumbai Indians
+610,SMSM Senanayake,Bowler,2013,2013,Kolkata Knight Riders
+611,SN Khan,Batter,2015,2023,Delhi Capitals | Punjab Kings | Royal Challengers Bengaluru
+612,SN Thakur,All-Rounder,2015,2024,Chennai Super Kings | Delhi Capitals | Kolkata Knight Riders | Punjab Kings | Rising Pune Supergiant
+613,SO Hetmyer,Batter,2019,2024,Delhi Capitals | Rajasthan Royals | Royal Challengers Bengaluru
+614,SP Fleming,Batter,2008,2008,Chennai Super Kings
+615,SP Goswami,Batter,2008,2020,Kolkata Knight Riders | Rajasthan Royals | Royal Challengers Bengaluru | Sunrisers Hyderabad
+616,SP Jackson,Batter,2017,2022,Kolkata Knight Riders
+617,SP Narine,All-Rounder,2012,2024,Kolkata Knight Riders
+618,SPD Smith,Batter,2012,2021,Delhi Capitals | Pune Warriors | Rajasthan Royals | Rising Pune Supergiant
+619,SR Tendulkar,Batter,2008,2013,Mumbai Indians
+620,SR Watson,All-Rounder,2008,2020,Chennai Super Kings | Rajasthan Royals | Royal Challengers Bengaluru
+621,SS Agarwal,Fielder/Sub,2017,2017,Gujarat Lions
+622,SS Cottrell,Bowler,2020,2020,Punjab Kings
+623,SS Iyer,Batter,2015,2024,Delhi Capitals | Kolkata Knight Riders
+624,SS Mundhe,Fielder/Sub,2011,2011,Pune Warriors
+625,SS Prabhudessai,Batter,2022,2024,Royal Challengers Bengaluru
+626,SS Sarkar,Fielder/Sub,2009,2009,Kolkata Knight Riders
+627,SS Shaikh,Batter,2009,2009,Kolkata Knight Riders
+628,SS Tiwary,Batter,2008,2021,Delhi Capitals | Mumbai Indians | Rising Pune Supergiant | Royal Challengers Bengaluru
+629,SSB Magala,Fielder/Sub,2023,2023,Chennai Super Kings
+630,ST Jayasuriya,All-Rounder,2008,2010,Mumbai Indians
+631,STR Binny,All-Rounder,2010,2019,Mumbai Indians | Rajasthan Royals | Royal Challengers Bengaluru
+632,SV Samson,Batter,2013,2024,Delhi Capitals | Rajasthan Royals
+633,SW Billings,Batter,2016,2022,Chennai Super Kings | Delhi Capitals | Kolkata Knight Riders
+634,SW Tait,Bowler,2010,2013,Rajasthan Royals
+635,SZ Mulani,Batter,2024,2024,Mumbai Indians
+636,Sachin Baby,Batter,2013,2021,Rajasthan Royals | Royal Challengers Bengaluru
+637,Salman Butt,Batter,2008,2008,Kolkata Knight Riders
+638,Sameer Rizvi,Batter,2024,2024,Chennai Super Kings
+639,Sandeep Sharma,All-Rounder,2013,2024,Punjab Kings | Rajasthan Royals | Sunrisers Hyderabad
+640,Sanvir Singh,Batter,2023,2024,Sunrisers Hyderabad
+641,Saurav Chauhan,Batter,2024,2024,Royal Challengers Bengaluru
+642,Shahbaz Ahmed,All-Rounder,2020,2024,Royal Challengers Bengaluru | Sunrisers Hyderabad
+643,Shahid Afridi,Bowler,2008,2008,Deccan Chargers
+644,Shakib Al Hasan,All-Rounder,2011,2021,Kolkata Knight Riders | Sunrisers Hyderabad
+645,Shashank Singh,Batter,2022,2024,Punjab Kings | Sunrisers Hyderabad
+646,Shivam Mavi,All-Rounder,2018,2023,Gujarat Titans | Kolkata Knight Riders
+647,Shivam Sharma,Bowler,2014,2015,Punjab Kings
+648,Shivam Singh,Batter,2024,2024,Punjab Kings
+649,Shoaib Ahmed,Bowler,2009,2009,Deccan Chargers
+650,Shoaib Akhtar,Bowler,2008,2008,Kolkata Knight Riders
+651,Shoaib Malik,Batter,2008,2008,Delhi Capitals
+652,Shubman Gill,Batter,2018,2024,Gujarat Titans | Kolkata Knight Riders
+653,Sikandar Raza,Batter,2023,2024,Punjab Kings
+654,Simarjeet Singh,Bowler,2022,2024,Chennai Super Kings
+655,Sohail Tanvir,Bowler,2008,2008,Rajasthan Royals
+656,Sonu Yadav,Fielder/Sub,2023,2023,Royal Challengers Bengaluru
+657,Subhransu Senapati,Fielder/Sub,2023,2023,Chennai Super Kings
+658,Sumit Kumar,Batter,2024,2024,Delhi Capitals
+659,Sunny Gupta,Batter,2012,2012,Delhi Capitals
+660,Sunny Singh,Batter,2011,2011,Punjab Kings
+661,Suyash Sharma,Bowler,2023,2024,Kolkata Knight Riders
+662,Swapnil Singh,Bowler,2016,2024,Lucknow Super Giants | Punjab Kings | Royal Challengers Bengaluru
+663,T Banton,Batter,2020,2020,Kolkata Knight Riders
+664,T Henderson,Batter,2009,2009,Rajasthan Royals
+665,T Kohler-Cadmore,Batter,2024,2024,Rajasthan Royals
+666,T Kohli,Batter,2008,2009,Punjab Kings | Rajasthan Royals
+667,T Mishra,Fielder/Sub,2012,2012,Deccan Chargers
+668,T Natarajan,Bowler,2017,2024,Punjab Kings | Sunrisers Hyderabad
+669,T Shamsi,Bowler,2016,2021,Rajasthan Royals | Royal Challengers Bengaluru
+670,T Stubbs,Batter,2022,2024,Delhi Capitals | Mumbai Indians
+671,T Taibu,Batter,2008,2008,Kolkata Knight Riders
+672,T Thushara,Bowler,2009,2010,Chennai Super Kings
+673,TA Boult,All-Rounder,2015,2024,Delhi Capitals | Kolkata Knight Riders | Mumbai Indians | Rajasthan Royals | Sunrisers Hyderabad
+674,TD Paine,Batter,2011,2011,Pune Warriors
+675,TG Southee,All-Rounder,2011,2023,Chennai Super Kings | Kolkata Knight Riders | Mumbai Indians | Rajasthan Royals | Royal Challengers Bengaluru
+676,TH David,Batter,2021,2024,Mumbai Indians | Royal Challengers Bengaluru
+677,TK Curran,All-Rounder,2018,2021,Delhi Capitals | Kolkata Knight Riders | Rajasthan Royals
+678,TL Seifert,Batter,2021,2022,Delhi Capitals | Kolkata Knight Riders
+679,TL Suman,All-Rounder,2009,2013,Deccan Chargers | Mumbai Indians | Pune Warriors
+680,TM Dilshan,All-Rounder,2008,2013,Delhi Capitals | Royal Challengers Bengaluru
+681,TM Head,Batter,2016,2024,Royal Challengers Bengaluru | Sunrisers Hyderabad
+682,TM Srivastava,Batter,2008,2009,Punjab Kings
+683,TP Sudhindra,Bowler,2012,2012,Deccan Chargers
+684,TR Birt,Batter,2011,2011,Delhi Capitals
+685,TS Mills,Bowler,2017,2022,Mumbai Indians | Royal Challengers Bengaluru
+686,TU Deshpande,Bowler,2020,2024,Chennai Super Kings | Delhi Capitals
+687,Tanay Thyagarajan,Fielder/Sub,2024,2024,Punjab Kings
+688,Tanush Kotian,Batter,2024,2024,Rajasthan Royals
+689,Tejas Baroka,Fielder/Sub,2017,2017,Gujarat Lions
+690,Tilak Varma,Batter,2022,2024,Mumbai Indians
+691,U Kaul,Batter,2008,2008,Punjab Kings
+692,UA Birla,Batter,2013,2013,Pune Warriors
+693,UBT Chand,Batter,2011,2016,Delhi Capitals | Mumbai Indians | Rajasthan Royals
+694,UT Khawaja,Batter,2016,2016,Rising Pune Supergiant
+695,UT Yadav,All-Rounder,2010,2024,Delhi Capitals | Gujarat Titans | Kolkata Knight Riders | Royal Challengers Bengaluru
+696,Umar Gul,Bowler,2008,2008,Kolkata Knight Riders
+697,Umran Malik,Bowler,2021,2024,Sunrisers Hyderabad
+698,V Kaverappa,Fielder/Sub,2024,2024,Punjab Kings
+699,V Kohli,All-Rounder,2008,2024,Royal Challengers Bengaluru
+700,V Pratap Singh,Bowler,2012,2012,Deccan Chargers
+701,V Sehwag,All-Rounder,2008,2015,Delhi Capitals | Punjab Kings
+702,V Shankar,All-Rounder,2014,2024,Chennai Super Kings | Delhi Capitals | Gujarat Titans | Sunrisers Hyderabad
+703,V Viyaskanth,Bowler,2024,2024,Sunrisers Hyderabad
+704,VG Arora,Bowler,2022,2024,Kolkata Knight Riders | Punjab Kings
+705,VH Zol,Batter,2014,2014,Royal Challengers Bengaluru
+706,VR Aaron,All-Rounder,2011,2022,Delhi Capitals | Gujarat Titans | Punjab Kings | Rajasthan Royals | Royal Challengers Bengaluru
+707,VR Iyer,Batter,2021,2024,Kolkata Knight Riders
+708,VRV Singh,Bowler,2008,2010,Punjab Kings
+709,VS Malik,Bowler,2009,2014,Punjab Kings | Rajasthan Royals
+710,VS Yeligati,Batter,2008,2008,Mumbai Indians
+711,VVS Laxman,Batter,2008,2011,Deccan Chargers | Kochi Tuskers Kerala
+712,VY Mahesh,Bowler,2008,2012,Chennai Super Kings | Delhi Capitals
+713,Vijaykumar Vyshak,Bowler,2023,2024,Royal Challengers Bengaluru
+714,Virat Singh,Batter,2021,2021,Sunrisers Hyderabad
+715,Vishnu Vinod,Batter,2017,2023,Mumbai Indians | Royal Challengers Bengaluru
+716,Vivrant Sharma,Batter,2023,2023,Sunrisers Hyderabad
+717,W Jaffer,Batter,2008,2009,Royal Challengers Bengaluru
+718,WA Mota,Batter,2008,2009,Punjab Kings
+719,WD Parnell,All-Rounder,2011,2023,Delhi Capitals | Pune Warriors | Royal Challengers Bengaluru
+720,WG Jacks,Batter,2024,2024,Royal Challengers Bengaluru
+721,WP Saha,Batter,2008,2024,Chennai Super Kings | Gujarat Titans | Kolkata Knight Riders | Punjab Kings | Sunrisers Hyderabad
+722,WPUJC Vaas,All-Rounder,2008,2010,Deccan Chargers
+723,Washington Sundar,All-Rounder,2017,2024,Rising Pune Supergiant | Royal Challengers Bengaluru | Sunrisers Hyderabad
+724,X Thalaivan Sargunam,Batter,2013,2013,Sunrisers Hyderabad
+725,Y Gnaneswara Rao,Batter,2011,2011,Kochi Tuskers Kerala
+726,Y Nagar,Batter,2009,2012,Delhi Capitals
+727,Y Prithvi Raj,Batter,2019,2019,Kolkata Knight Riders
+728,Y Venugopal Rao,All-Rounder,2008,2014,Deccan Chargers | Delhi Capitals | Sunrisers Hyderabad
+729,YA Abdulla,Bowler,2009,2010,Punjab Kings
+730,YBK Jaiswal,Batter,2020,2024,Rajasthan Royals
+731,YK Pathan,All-Rounder,2008,2019,Kolkata Knight Riders | Rajasthan Royals | Sunrisers Hyderabad
+732,YS Chahal,All-Rounder,2013,2024,Mumbai Indians | Rajasthan Royals | Royal Challengers Bengaluru
+733,YV Dhull,Batter,2023,2023,Delhi Capitals
+734,YV Takawale,Batter,2008,2014,Mumbai Indians | Royal Challengers Bengaluru
+735,Yash Dayal,Bowler,2022,2024,Gujarat Titans | Royal Challengers Bengaluru
+736,Yash Thakur,Bowler,2023,2024,Lucknow Super Giants
+737,Yashpal Singh,Batter,2009,2009,Kolkata Knight Riders
+738,Younis Khan,Batter,2008,2008,Rajasthan Royals
+739,Yudhvir Singh,Bowler,2023,2024,Lucknow Super Giants
+740,Yuvraj Singh,All-Rounder,2008,2019,Delhi Capitals | Mumbai Indians | Pune Warriors | Punjab Kings | Royal Challengers Bengaluru | Sunrisers Hyderabad
+741,Z Khan,All-Rounder,2008,2017,Delhi Capitals | Mumbai Indians | Royal Challengers Bengaluru
