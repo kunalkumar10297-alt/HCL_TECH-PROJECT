@@ -1,0 +1,264 @@
+// ============================================================================
+// IPL Player Performance Dashboard - Production DAX Measure Library
+// ============================================================================
+// Organize into a dedicated Measure Table (`_Measures`) in Power BI Desktop.
+// All ratios use DIVIDE() to safely handle zero dismissals / zero balls.
+// ============================================================================
+
+// ----------------------------------------------------------------------------
+// 1. BATTING KPIs (fact_player_batting_innings)
+// ----------------------------------------------------------------------------
+Total Runs = SUM(fact_player_batting_innings[runs_scored])
+
+Batting Innings = COUNTROWS(fact_player_batting_innings)
+
+Not Outs = SUM(fact_player_batting_innings[is_not_out])
+
+Retired Hurt Count = SUM(fact_player_batting_innings[is_retired_hurt])
+
+Dismissals = SUM(fact_player_batting_innings[is_dismissed])
+
+Balls Faced = SUM(fact_player_batting_innings[balls_faced])
+
+Batting Average =
+DIVIDE(
+    [Total Runs],
+    [Dismissals],
+    BLANK()
+)
+
+Batting Strike Rate =
+DIVIDE(
+    [Total Runs] * 100,
+    [Balls Faced],
+    BLANK()
+)
+
+High Score = MAX(fact_player_batting_innings[runs_scored])
+
+Fours = SUM(fact_player_batting_innings[fours])
+
+Sixes = SUM(fact_player_batting_innings[sixes])
+
+Fifties (50s) = SUM(fact_player_batting_innings[is_fifty])
+
+Hundreds (100s) = SUM(fact_player_batting_innings[is_hundred])
+
+Ducks = SUM(fact_player_batting_innings[is_duck])
+
+Boundary Run % =
+DIVIDE(
+    ([Fours] * 4) + ([Sixes] * 6),
+    [Total Runs],
+    0
+)
+
+// ----------------------------------------------------------------------------
+// 2. BOWLING KPIs (fact_player_bowling_innings)
+// ----------------------------------------------------------------------------
+Total Wickets = SUM(fact_player_bowling_innings[wickets_taken])
+
+Bowling Innings = COUNTROWS(fact_player_bowling_innings)
+
+Legal Balls Bowled = SUM(fact_player_bowling_innings[legal_balls_bowled])
+
+Overs Bowled (Decimal) =
+VAR _balls = [Legal Balls Bowled]
+RETURN
+    QUOTIENT(_balls, 6) + MOD(_balls, 6) / 10
+
+Runs Conceded = SUM(fact_player_bowling_innings[runs_conceded])
+
+Maidens = SUM(fact_player_bowling_innings[maidens])
+
+Dot Balls Bowled = SUM(fact_player_bowling_innings[dots_bowled])
+
+Bowling Economy =
+DIVIDE(
+    [Runs Conceded] * 6,
+    [Legal Balls Bowled],
+    BLANK()
+)
+
+Bowling Average =
+DIVIDE(
+    [Runs Conceded],
+    [Total Wickets],
+    BLANK()
+)
+
+Bowling Strike Rate =
+DIVIDE(
+    [Legal Balls Bowled],
+    [Total Wickets],
+    BLANK()
+)
+
+Dot Ball % =
+DIVIDE(
+    [Dot Balls Bowled],
+    [Legal Balls Bowled],
+    0
+)
+
+Four-Wicket Hauls = SUM(fact_player_bowling_innings[is_four_wkt_haul])
+
+// ----------------------------------------------------------------------------
+// 3. TIE-AWARE SEASON & CAREER RANKINGS (SKIP matches SQL RANK())
+// ----------------------------------------------------------------------------
+Season Batting Rank =
+IF(
+    NOT ISBLANK([Total Runs]),
+    RANKX(
+        ALLSELECTED(dim_player[player_name]),
+        [Total Runs],
+        ,
+        DESC,
+        SKIP
+    )
+)
+
+Season Batting Dense Rank =
+IF(
+    NOT ISBLANK([Total Runs]),
+    RANKX(
+        ALLSELECTED(dim_player[player_name]),
+        [Total Runs],
+        ,
+        DESC,
+        DENSE
+    )
+)
+
+Season Bowling Rank =
+IF(
+    NOT ISBLANK([Total Wickets]),
+    RANKX(
+        ALLSELECTED(dim_player[player_name]),
+        [Total Wickets],
+        ,
+        DESC,
+        SKIP
+    )
+)
+
+Season Orange Cap Holder =
+VAR _TopRuns =
+    MAXX(
+        ALLSELECTED(dim_player[player_name]),
+        [Total Runs]
+    )
+VAR _Leaders =
+    FILTER(
+        ALLSELECTED(dim_player[player_name]),
+        [Total Runs] = _TopRuns && _TopRuns > 0
+    )
+RETURN
+    CONCATENATEX(_Leaders, dim_player[player_name], " & ")
+
+Season Purple Cap Holder =
+VAR _TopWkts =
+    MAXX(
+        ALLSELECTED(dim_player[player_name]),
+        [Total Wickets]
+    )
+VAR _Leaders =
+    FILTER(
+        ALLSELECTED(dim_player[player_name]),
+        [Total Wickets] = _TopWkts && _TopWkts > 0
+    )
+RETURN
+    CONCATENATEX(_Leaders, dim_player[player_name], " & ")
+
+// ----------------------------------------------------------------------------
+// 4. PHASE-WISE DRILL-DOWN (fact_deliveries, excluding Super Overs)
+// ----------------------------------------------------------------------------
+Phase Runs (No Super Over) =
+CALCULATE(
+    SUM(fact_deliveries[batsman_runs]),
+    fact_deliveries[is_super_over] = 0
+)
+
+Phase Balls Faced =
+CALCULATE(
+    SUM(fact_deliveries[is_legal_ball_batter]),
+    fact_deliveries[is_super_over] = 0
+)
+
+Phase Strike Rate =
+DIVIDE(
+    [Phase Runs (No Super Over)] * 100,
+    [Phase Balls Faced],
+    BLANK()
+)
+
+// ----------------------------------------------------------------------------
+// 5. PLAYER COMPARISON PAGE MEASURES (Player A = dim_player, Player B = dim_player_compare)
+// ----------------------------------------------------------------------------
+Player A Label = SELECTEDVALUE(dim_player[player_name], "Select Player A")
+
+Player B Label = SELECTEDVALUE(dim_player_compare[Compare Player], "Select Player B")
+
+Player B Runs =
+VAR _CompId = SELECTEDVALUE(dim_player_compare[compare_player_id])
+RETURN
+    IF(
+        NOT ISBLANK(_CompId),
+        CALCULATE(
+            [Total Runs],
+            REMOVEFILTERS(dim_player),
+            TREATAS({_CompId}, fact_player_batting_innings[player_id])
+        )
+    )
+
+Player B Batting Average =
+VAR _CompId = SELECTEDVALUE(dim_player_compare[compare_player_id])
+RETURN
+    IF(
+        NOT ISBLANK(_CompId),
+        CALCULATE(
+            [Batting Average],
+            REMOVEFILTERS(dim_player),
+            TREATAS({_CompId}, fact_player_batting_innings[player_id])
+        )
+    )
+
+Player B Strike Rate =
+VAR _CompId = SELECTEDVALUE(dim_player_compare[compare_player_id])
+RETURN
+    IF(
+        NOT ISBLANK(_CompId),
+        CALCULATE(
+            [Batting Strike Rate],
+            REMOVEFILTERS(dim_player),
+            TREATAS({_CompId}, fact_player_batting_innings[player_id])
+        )
+    )
+
+Player B Wickets =
+VAR _CompId = SELECTEDVALUE(dim_player_compare[compare_player_id])
+RETURN
+    IF(
+        NOT ISBLANK(_CompId),
+        CALCULATE(
+            [Total Wickets],
+            REMOVEFILTERS(dim_player),
+            TREATAS({_CompId}, fact_player_bowling_innings[player_id])
+        )
+    )
+
+Player B Economy =
+VAR _CompId = SELECTEDVALUE(dim_player_compare[compare_player_id])
+RETURN
+    IF(
+        NOT ISBLANK(_CompId),
+        CALCULATE(
+            [Bowling Economy],
+            REMOVEFILTERS(dim_player),
+            TREATAS({_CompId}, fact_player_bowling_innings[player_id])
+        )
+    )
+
+Runs Delta (A minus B) = [Total Runs] - [Player B Runs]
+
+Strike Rate Delta (A minus B) = [Batting Strike Rate] - [Player B Strike Rate]

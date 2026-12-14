@@ -1,0 +1,15 @@
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Local generated SQLite cache & raw download archive
+data/cleaned/ipl_analytics.db
+data/raw/ipl-kaggle.zip
+
+# Oracle SQL*Loader runtime logs
+logs/
+*.bad
+*.dsc

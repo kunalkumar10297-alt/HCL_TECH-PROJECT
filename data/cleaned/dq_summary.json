@@ -1,0 +1,74 @@
+{
+  "raw_row_counts": {
+    "matches": 1095,
+    "deliveries": 260920
+  },
+  "raw_null_counts": {
+    "matches": {
+      "city": 51,
+      "player_of_match": 5,
+      "winner": 5,
+      "result_margin": 19,
+      "target_runs": 3,
+      "target_overs": 3,
+      "method": 1074
+    },
+    "deliveries": {
+      "extras_type": 246795,
+      "player_dismissed": 247970,
+      "dismissal_kind": 247970,
+      "fielder": 251566
+    }
+  },
+  "missing_city_imputed": 51,
+  "raw_venue_count": 58,
+  "canonical_team_count": 15,
+  "canonical_venue_count": 36,
+  "super_over_deliveries": 161,
+  "normal_deliveries": 260759,
+  "non_striker_dismissals": 533,
+  "retired_hurt_events": 15,
+  "retired_out_events": 3,
+  "obstructing_field_events": 3,
+  "short_non_final_overs_count": 4,
+  "short_non_final_overs_examples": [
+    {
+      "match_id": 335987,
+      "inning": 1,
+      "over": 7,
+      "over_legal_balls": 5.0
+    },
+    {
+      "match_id": 336015,
+      "inning": 2,
+      "over": 14,
+      "over_legal_balls": 5.0
+    },
+    {
+      "match_id": 501202,
+      "inning": 1,
+      "over": 5,
+      "over_legal_balls": 5.0
+    },
+    {
+      "match_id": 501255,
+      "inning": 2,
+      "over": 9,
+      "over_legal_balls": 5.0
+    }
+  ],
+  "extra_legal_ball_overs_count": 29,
+  "matches_with_no_result": 5,
+  "matches_with_dls_method": 21,
+  "total_players": 741,
+  "cleaned_row_counts": {
+    "dim_season.csv": 17,
+    "dim_team.csv": 15,
+    "dim_venue.csv": 36,
+    "dim_player.csv": 741,
+    "dim_match.csv": 1095,
+    "fact_deliveries.csv": 260920,
+    "fact_player_batting_innings.csv": 16842,
+    "fact_player_bowling_innings.csv": 12978
+  }
+}

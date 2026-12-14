@@ -1,0 +1,114 @@
+{
+  "batters_verified": [
+    {
+      "player_name": "V Kohli",
+      "innings": 244,
+      "not_outs": 37,
+      "retired_hurt": 0,
+      "runs": 8004,
+      "balls_faced": 6065,
+      "average": 38.67,
+      "strike_rate": 131.97,
+      "fifties": 55,
+      "hundreds": 8,
+      "high_score": 113,
+      "official_match": "EXACT_MATCH"
+    },
+    {
+      "player_name": "S Dhawan",
+      "innings": 221,
+      "not_outs": 29,
+      "retired_hurt": 1,
+      "runs": 6769,
+      "balls_faced": 5324,
+      "average": 35.26,
+      "strike_rate": 127.14,
+      "fifties": 51,
+      "hundreds": 2,
+      "high_score": 106,
+      "official_match": "EXACT_MATCH"
+    },
+    {
+      "player_name": "RG Sharma",
+      "innings": 252,
+      "not_outs": 29,
+      "retired_hurt": 0,
+      "runs": 6628,
+      "balls_faced": 5054,
+      "average": 29.72,
+      "strike_rate": 131.14,
+      "fifties": 43,
+      "hundreds": 2,
+      "high_score": 109,
+      "official_match": "EXACT_MATCH"
+    },
+    {
+      "player_name": "DA Warner",
+      "innings": 184,
+      "not_outs": 22,
+      "retired_hurt": 0,
+      "runs": 6565,
+      "balls_faced": 4697,
+      "average": 40.52,
+      "strike_rate": 139.77,
+      "fifties": 62,
+      "hundreds": 4,
+      "high_score": 126,
+      "official_match": "EXACT_MATCH"
+    },
+    {
+      "player_name": "MS Dhoni",
+      "innings": 229,
+      "not_outs": 95,
+      "retired_hurt": 0,
+      "runs": 5243,
+      "balls_faced": 3812,
+      "average": 39.13,
+      "strike_rate": 137.54,
+      "fifties": 24,
+      "hundreds": 0,
+      "high_score": 84,
+      "official_match": "EXACT_MATCH"
+    }
+  ],
+  "bowlers_verified": [
+    {
+      "player_name": "YS Chahal",
+      "innings": 159,
+      "wickets": 205,
+      "economy": 7.84,
+      "bowl_avg": 22.45,
+      "bowl_sr": 17.18,
+      "all_time_rank": 1,
+      "official_match": "EXACT_MATCH"
+    },
+    {
+      "player_name": "SP Narine",
+      "innings": 175,
+      "wickets": 180,
+      "economy": 6.73,
+      "bowl_avg": 25.39,
+      "bowl_sr": 22.64,
+      "all_time_rank": 5,
+      "official_match": "EXACT_MATCH"
+    },
+    {
+      "player_name": "JJ Bumrah",
+      "innings": 133,
+      "wickets": 165,
+      "economy": 7.3,
+      "bowl_avg": 22.52,
+      "bowl_sr": 18.5,
+      "all_time_rank": 9,
+      "official_match": "EXACT_MATCH"
+    }
+  ],
+  "top20_season_batting_ties": 29,
+  "top10_season_bowling_ties": 106,
+  "ball_quality_flags": {
+    "OK": 260507,
+    "EXTRA_BALLS_OVER": 225,
+    "SUPER_OVER": 161,
+    "SHORT_NON_FINAL_OVER": 27
+  }
+}
